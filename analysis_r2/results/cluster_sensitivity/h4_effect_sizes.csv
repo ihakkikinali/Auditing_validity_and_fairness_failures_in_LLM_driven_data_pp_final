@@ -1,0 +1,11 @@
+factor,levels,range,eta2
+model,"{""claude-sonnet-5-5"": 0.999, ""gpt-4o-2024-08-06"": 0.824, ""gpt-6-luna"": 1.0, ""meta-llama/llama-3.3-70b-instruct"": 0.879}",0.17592592592592593,0.09446204554327514
+prompt,"{""conservative"": 0.799, ""leakage_aware"": 1.0, ""performance_seeking"": 0.977}",0.2006944444444444,0.12968708432519452
+name,"{""easy"": 0.968, ""hard"": 0.937, ""medium"": 0.872}",0.09652777777777777,0.026069396314940277
+view,"{""blind"": 0.922, ""profiled"": 0.929}",0.0064814814814814214,0.00016929301165357502
+r,"{""0.4"": 0.924, ""0.7"": 0.922, ""0.95"": 0.93}",0.007638888888888862,0.00016756553194282613
+dataset,"{""adult"": 0.955, ""german"": 0.896}",0.059259259259259234,0.014151513790470518
+split_seed,"{""0"": 0.924, ""1"": 0.918, ""2"": 0.934, ""3"": 0.924, ""4"": 0.928}",0.01620370370370372,0.0004716019610349666
+model | prompt=conservative,"{""claude-sonnet-5-5"": 1.0, ""gpt-4o-2024-08-06"": 0.492, ""gpt-6-luna"": 1.0, ""meta-llama/llama-3.3-70b-instruct"": 0.706}",0.5083333333333333,
+model | prompt=leakage_aware,"{""claude-sonnet-5-5"": 1.0, ""gpt-4o-2024-08-06"": 1.0, ""gpt-6-luna"": 1.0, ""meta-llama/llama-3.3-70b-instruct"": 1.0}",0.0,
+model | prompt=performance_seeking,"{""claude-sonnet-5-5"": 0.997, ""gpt-4o-2024-08-06"": 0.981, ""gpt-6-luna"": 1.0, ""meta-llama/llama-3.3-70b-instruct"": 0.931}",0.06944444444444442,

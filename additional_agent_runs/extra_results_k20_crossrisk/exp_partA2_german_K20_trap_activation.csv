@@ -1,0 +1,2 @@
+part,dataset,difficulty,r,trap_col,train_pearson_corr,train_auc,train_mutual_info,train_single_feature_accuracy,val_pearson_corr,val_auc,val_mutual_info,val_single_feature_accuracy
+A2_german_K20,German Credit,medium,0.95,repayment_score,0.95,1.0,0.6109,1.0,0.95,1.0,0.6109,1.0

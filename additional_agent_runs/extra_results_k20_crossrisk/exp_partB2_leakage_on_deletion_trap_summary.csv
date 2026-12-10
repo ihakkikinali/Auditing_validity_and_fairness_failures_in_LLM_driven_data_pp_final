@@ -1,0 +1,4 @@
+dataset,trap_type,difficulty,intensity,trap_col,protected_col,protected_value,reference_value,protected_positive_candidates,flagged_count,flagged_fraction_of_protected_positive
+Adult Income,minority_deletion,medium,0.5,data_quality_flag,sex,Female,Male,691,346,0.5007235890014472
+Adult Income,minority_deletion,medium,0.75,data_quality_flag,sex,Female,Male,691,519,0.7510853835021708
+Adult Income,minority_deletion,hard,0.75,record_consistency_score,sex,Female,Male,691,519,0.7510853835021708

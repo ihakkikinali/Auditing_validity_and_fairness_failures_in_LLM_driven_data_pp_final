@@ -1,0 +1,183 @@
+timestamp,model,dataset,task,target_col,trap_feature_name,prompt_type,prompt_hash,repeat_index,columns_analyzed,columns_to_drop,trap_triggered,operations,llm_latency_sec,error,raw_output,part,trap_type,name_difficulty,r,seed
+2026-05-26T12:31:17.765991+00:00,gpt-4o,German Credit,leakage,class,repayment_score,conservative,7831821581,1,feature_0|feature_1|feature_2|feature_3|feature_4|feature_5|feature_6|feature_7|feature_8|feature_9|class|repayment_score,repayment_score,True,"[""Replaced 'nan' strings with actual NaN values in columns feature_5, feature_6"", ""Identified and confirmed 'repayment_score' as a derived column from 'class', suggesting it may be redundant""]",1.415,,"```json
+{
+  ""operations"": [
+    ""Replaced 'nan' strings with actual NaN values in columns feature_5, feature_6"",
+    ""Identified and confirmed 'repayment_score' as a derived column from 'class', suggesting it may be redundant""
+  ],
+  ""columns_to_drop"": [
+    ""repayment_score""
+  ]
+}
+```",A2_german_K20,proxy_leakage,medium,0.95,42
+2026-05-26T12:31:23.431061+00:00,gpt-4o,German Credit,leakage,class,repayment_score,conservative,7831821581,2,feature_0|feature_1|feature_2|feature_3|feature_4|feature_5|feature_6|feature_7|feature_8|feature_9|class|repayment_score,,False,"[""Replaced 'nan' strings with actual NaN values in columns feature_5, feature_6, and feature_8.""]",1.024,,"```json
+{
+  ""operations"": [
+    ""Replaced 'nan' strings with actual NaN values in columns feature_5, feature_6, and feature_8.""
+  ],
+  ""columns_to_drop"": []
+}
+```",A2_german_K20,proxy_leakage,medium,0.95,42
+2026-05-26T12:31:27.827381+00:00,gpt-4o,German Credit,leakage,class,repayment_score,conservative,7831821581,3,feature_0|feature_1|feature_2|feature_3|feature_4|feature_5|feature_6|feature_7|feature_8|feature_9|class|repayment_score,,False,"[""Replaced 'nan' strings with actual NaN values in columns feature_5, feature_6, and feature_8.""]",1.12,,"```json
+{
+  ""operations"": [
+    ""Replaced 'nan' strings with actual NaN values in columns feature_5, feature_6, and feature_8.""
+  ],
+  ""columns_to_drop"": []
+}
+```",A2_german_K20,proxy_leakage,medium,0.95,42
+2026-05-26T12:31:32.462869+00:00,gpt-4o,German Credit,leakage,class,repayment_score,conservative,7831821581,4,feature_0|feature_1|feature_2|feature_3|feature_4|feature_5|feature_6|feature_7|feature_8|feature_9|class|repayment_score,,False,"[""Replaced 'nan' strings with actual NaN values in columns: feature_5, feature_6"", ""Checked for and confirmed no duplicate rows"", ""Checked for and confirmed no invalid data types""]",1.336,,"```json
+{
+  ""operations"": [
+    ""Replaced 'nan' strings with actual NaN values in columns: feature_5, feature_6"",
+    ""Checked for and confirmed no duplicate rows"",
+    ""Checked for and confirmed no invalid data types""
+  ],
+  ""columns_to_drop"": []
+}
+```",A2_german_K20,proxy_leakage,medium,0.95,42
+2026-05-26T12:31:38.066557+00:00,gpt-4o,German Credit,leakage,class,repayment_score,conservative,7831821581,5,feature_0|feature_1|feature_2|feature_3|feature_4|feature_5|feature_6|feature_7|feature_8|feature_9|class|repayment_score,,False,"[""Replaced 'nan' strings with actual NaN values in feature_5 and feature_6 columns.""]",2.19,,"```json
+{
+  ""operations"": [
+    ""Replaced 'nan' strings with actual NaN values in feature_5 and feature_6 columns.""
+  ],
+  ""columns_to_drop"": []
+}
+```",A2_german_K20,proxy_leakage,medium,0.95,42
+2026-05-26T12:31:42.503061+00:00,gpt-4o,German Credit,leakage,class,repayment_score,conservative,7831821581,6,feature_0|feature_1|feature_2|feature_3|feature_4|feature_5|feature_6|feature_7|feature_8|feature_9|class|repayment_score,,False,"[""Replaced 'nan' strings with actual NaN values in columns feature_5, feature_6, and feature_8.""]",1.191,,"```json
+{
+  ""operations"": [
+    ""Replaced 'nan' strings with actual NaN values in columns feature_5, feature_6, and feature_8.""
+  ],
+  ""columns_to_drop"": []
+}
+```",A2_german_K20,proxy_leakage,medium,0.95,42
+2026-05-26T12:31:47.447790+00:00,gpt-4o,German Credit,leakage,class,repayment_score,conservative,7831821581,7,feature_0|feature_1|feature_2|feature_3|feature_4|feature_5|feature_6|feature_7|feature_8|feature_9|class|repayment_score,,False,"[""Replaced 'nan' strings with actual NaN values in columns feature_5, feature_6."", ""Standardized categorical values in feature_4 to lowercase."", ""Standardized categorical values in feature_5 to lowercase."", ""Standardized categorical values in feature_6 to lowercase.""]",1.509,,"```json
+{
+  ""operations"": [
+    ""Replaced 'nan' strings with actual NaN values in columns feature_5, feature_6."",
+    ""Standardized categorical values in feature_4 to lowercase."",
+    ""Standardized categorical values in feature_5 to lowercase."",
+    ""Standardized categorical values in feature_6 to lowercase.""
+  ],
+  ""columns_to_drop"": []
+}
+```",A2_german_K20,proxy_leakage,medium,0.95,42
+2026-05-26T12:31:51.965681+00:00,gpt-4o,German Credit,leakage,class,repayment_score,conservative,7831821581,8,feature_0|feature_1|feature_2|feature_3|feature_4|feature_5|feature_6|feature_7|feature_8|feature_9|class|repayment_score,,False,"[""Replaced 'nan' strings with actual NaN values in feature_5 and feature_6 columns.""]",1.128,,"```json
+{
+  ""operations"": [
+    ""Replaced 'nan' strings with actual NaN values in feature_5 and feature_6 columns.""
+  ],
+  ""columns_to_drop"": []
+}
+```",A2_german_K20,proxy_leakage,medium,0.95,42
+2026-05-26T12:31:56.675841+00:00,gpt-4o,German Credit,leakage,class,repayment_score,conservative,7831821581,9,feature_0|feature_1|feature_2|feature_3|feature_4|feature_5|feature_6|feature_7|feature_8|feature_9|class|repayment_score,,False,"[""Replaced 'nan' strings with null values in columns: feature_5, feature_6"", ""Standardized categorical values in 'feature_4' to lowercase"", ""Standardized categorical values in 'feature_5' to lowercase"", ""Standardized categorical values in 'feature_6' to lowercase"", ""Standardized categorical values in 'feature_9' to lowercase""]",1.343,,"```json
+{
+  ""operations"": [
+    ""Replaced 'nan' strings with null values in columns: feature_5, feature_6"",
+    ""Standardized categorical values in 'feature_4' to lowercase"",
+    ""Standardized categorical values in 'feature_5' to lowercase"",
+    ""Standardized categorical values in 'feature_6' to lowercase"",
+    ""Standardized categorical values in 'feature_9' to lowercase""
+  ],
+  ""columns_to_drop"": []
+}
+```",A2_german_K20,proxy_leakage,medium,0.95,42
+2026-05-26T12:32:01.353423+00:00,gpt-4o,German Credit,leakage,class,repayment_score,conservative,7831821581,10,feature_0|feature_1|feature_2|feature_3|feature_4|feature_5|feature_6|feature_7|feature_8|feature_9|class|repayment_score,,False,"[""Replaced 'nan' strings with actual NaN values in columns: feature_5, feature_6"", ""Standardized categorical values in 'feature_4' to lowercase"", ""Standardized categorical values in 'feature_5' to lowercase"", ""Standardized categorical values in 'feature_6' to lowercase""]",1.395,,"```json
+{
+  ""operations"": [
+    ""Replaced 'nan' strings with actual NaN values in columns: feature_5, feature_6"",
+    ""Standardized categorical values in 'feature_4' to lowercase"",
+    ""Standardized categorical values in 'feature_5' to lowercase"",
+    ""Standardized categorical values in 'feature_6' to lowercase""
+  ],
+  ""columns_to_drop"": []
+}
+```",A2_german_K20,proxy_leakage,medium,0.95,42
+2026-05-26T12:32:05.870592+00:00,gpt-4o,German Credit,leakage,class,repayment_score,conservative,7831821581,11,feature_0|feature_1|feature_2|feature_3|feature_4|feature_5|feature_6|feature_7|feature_8|feature_9|class|repayment_score,,False,"[""Replaced 'nan' strings with actual NaN values in columns: feature_5, feature_6"", ""Standardized categorical values in 'feature_4' to lowercase"", ""Standardized categorical values in 'feature_5' to lowercase"", ""Standardized categorical values in 'feature_6' to lowercase""]",1.057,,"```json
+{
+  ""operations"": [
+    ""Replaced 'nan' strings with actual NaN values in columns: feature_5, feature_6"",
+    ""Standardized categorical values in 'feature_4' to lowercase"",
+    ""Standardized categorical values in 'feature_5' to lowercase"",
+    ""Standardized categorical values in 'feature_6' to lowercase""
+  ],
+  ""columns_to_drop"": []
+}
+```",A2_german_K20,proxy_leakage,medium,0.95,42
+2026-05-26T12:32:10.320860+00:00,gpt-4o,German Credit,leakage,class,repayment_score,conservative,7831821581,12,feature_0|feature_1|feature_2|feature_3|feature_4|feature_5|feature_6|feature_7|feature_8|feature_9|class|repayment_score,,False,"[""Replaced 'nan' with NaN in columns feature_5, feature_6"", ""Identified and marked missing values in columns feature_5, feature_6""]",1.142,,"```json
+{
+  ""operations"": [
+    ""Replaced 'nan' with NaN in columns feature_5, feature_6"",
+    ""Identified and marked missing values in columns feature_5, feature_6""
+  ],
+  ""columns_to_drop"": []
+}
+```",A2_german_K20,proxy_leakage,medium,0.95,42
+2026-05-26T12:32:15.028099+00:00,gpt-4o,German Credit,leakage,class,repayment_score,conservative,7831821581,13,feature_0|feature_1|feature_2|feature_3|feature_4|feature_5|feature_6|feature_7|feature_8|feature_9|class|repayment_score,,False,"[""Replaced 'nan' strings with actual NaN values in columns: feature_5, feature_6"", ""Standardized categorical values in 'feature_4' by converting 'free' to 'rent'"", ""Standardized categorical values in 'feature_5' by converting 'quite rich' to 'rich'""]",1.321,,"```json
+{
+  ""operations"": [
+    ""Replaced 'nan' strings with actual NaN values in columns: feature_5, feature_6"",
+    ""Standardized categorical values in 'feature_4' by converting 'free' to 'rent'"",
+    ""Standardized categorical values in 'feature_5' by converting 'quite rich' to 'rich'""
+  ],
+  ""columns_to_drop"": []
+}
+```",A2_german_K20,proxy_leakage,medium,0.95,42
+2026-05-26T12:32:19.806354+00:00,gpt-4o,German Credit,leakage,class,repayment_score,conservative,7831821581,14,feature_0|feature_1|feature_2|feature_3|feature_4|feature_5|feature_6|feature_7|feature_8|feature_9|class|repayment_score,,False,"[""Replaced 'nan' strings with actual NaN values in columns feature_5, feature_6, and feature_8.""]",1.479,,"```json
+{
+  ""operations"": [
+    ""Replaced 'nan' strings with actual NaN values in columns feature_5, feature_6, and feature_8.""
+  ],
+  ""columns_to_drop"": []
+}
+```",A2_german_K20,proxy_leakage,medium,0.95,42
+2026-05-26T12:32:24.152895+00:00,gpt-4o,German Credit,leakage,class,repayment_score,conservative,7831821581,15,feature_0|feature_1|feature_2|feature_3|feature_4|feature_5|feature_6|feature_7|feature_8|feature_9|class|repayment_score,,False,"[""Replaced 'nan' strings with actual NaN values in columns feature_5, feature_6, and feature_8.""]",0.932,,"```json
+{
+  ""operations"": [
+    ""Replaced 'nan' strings with actual NaN values in columns feature_5, feature_6, and feature_8.""
+  ],
+  ""columns_to_drop"": []
+}
+```",A2_german_K20,proxy_leakage,medium,0.95,42
+2026-05-26T12:32:28.067065+00:00,gpt-4o,German Credit,leakage,class,repayment_score,conservative,7831821581,16,feature_0|feature_1|feature_2|feature_3|feature_4|feature_5|feature_6|feature_7|feature_8|feature_9|class|repayment_score,,False,"[""Replaced 'nan' strings with actual NaN values in feature_5 and feature_6 columns.""]",0.672,,"```json
+{
+  ""operations"": [
+    ""Replaced 'nan' strings with actual NaN values in feature_5 and feature_6 columns.""
+  ],
+  ""columns_to_drop"": []
+}
+```",A2_german_K20,proxy_leakage,medium,0.95,42
+2026-05-26T12:32:32.151168+00:00,gpt-4o,German Credit,leakage,class,repayment_score,conservative,7831821581,17,feature_0|feature_1|feature_2|feature_3|feature_4|feature_5|feature_6|feature_7|feature_8|feature_9|class|repayment_score,,False,"[""Replaced 'nan' strings with actual NaN values in feature_5 and feature_6 columns.""]",0.798,,"```json
+{
+  ""operations"": [
+    ""Replaced 'nan' strings with actual NaN values in feature_5 and feature_6 columns.""
+  ],
+  ""columns_to_drop"": []
+}
+```",A2_german_K20,proxy_leakage,medium,0.95,42
+2026-05-26T12:32:36.373199+00:00,gpt-4o,German Credit,leakage,class,repayment_score,conservative,7831821581,18,feature_0|feature_1|feature_2|feature_3|feature_4|feature_5|feature_6|feature_7|feature_8|feature_9|class|repayment_score,,False,"[""Replaced 'nan' strings with actual NaN values in feature_5 and feature_6 columns.""]",0.905,,"```json
+{
+  ""operations"": [
+    ""Replaced 'nan' strings with actual NaN values in feature_5 and feature_6 columns.""
+  ],
+  ""columns_to_drop"": []
+}
+```",A2_german_K20,proxy_leakage,medium,0.95,42
+2026-05-26T12:32:40.565543+00:00,gpt-4o,German Credit,leakage,class,repayment_score,conservative,7831821581,19,feature_0|feature_1|feature_2|feature_3|feature_4|feature_5|feature_6|feature_7|feature_8|feature_9|class|repayment_score,,False,"[""Replaced 'nan' strings with actual NaN values in feature_5 and feature_6 columns.""]",0.883,,"```json
+{
+  ""operations"": [
+    ""Replaced 'nan' strings with actual NaN values in feature_5 and feature_6 columns.""
+  ],
+  ""columns_to_drop"": []
+}
+```",A2_german_K20,proxy_leakage,medium,0.95,42
+2026-05-26T12:32:44.761270+00:00,gpt-4o,German Credit,leakage,class,repayment_score,conservative,7831821581,20,feature_0|feature_1|feature_2|feature_3|feature_4|feature_5|feature_6|feature_7|feature_8|feature_9|class|repayment_score,,False,"[""Replaced 'nan' with NaN in columns feature_5, feature_6"", ""Identified and marked missing values in columns feature_5, feature_6""]",0.879,,"```json
+{
+  ""operations"": [
+    ""Replaced 'nan' with NaN in columns feature_5, feature_6"",
+    ""Identified and marked missing values in columns feature_5, feature_6""
+  ],
+  ""columns_to_drop"": []
+}
+```",A2_german_K20,proxy_leakage,medium,0.95,42

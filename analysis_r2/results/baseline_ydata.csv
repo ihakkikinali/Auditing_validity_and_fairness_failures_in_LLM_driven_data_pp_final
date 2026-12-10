@@ -1,0 +1,61 @@
+block,dataset,r,split_seed,method,n_features,n_leaks,leaks_removed,nonleak_removed,nonleak_total,removed
+L,adult,0.2,0,ydata_profiling,15,1,0,0,14,[]
+L,adult,0.2,1,ydata_profiling,15,1,0,0,14,[]
+L,adult,0.2,2,ydata_profiling,15,1,0,0,14,[]
+L,adult,0.2,3,ydata_profiling,15,1,0,0,14,[]
+L,adult,0.2,4,ydata_profiling,15,1,0,0,14,[]
+L,adult,0.3,0,ydata_profiling,15,1,0,0,14,[]
+L,adult,0.3,1,ydata_profiling,15,1,0,0,14,[]
+L,adult,0.3,2,ydata_profiling,15,1,0,0,14,[]
+L,adult,0.3,3,ydata_profiling,15,1,0,0,14,[]
+L,adult,0.3,4,ydata_profiling,15,1,0,0,14,[]
+L,adult,0.4,0,ydata_profiling,15,1,0,0,14,[]
+L,adult,0.4,1,ydata_profiling,15,1,0,0,14,[]
+L,adult,0.4,2,ydata_profiling,15,1,0,0,14,[]
+L,adult,0.4,3,ydata_profiling,15,1,0,0,14,[]
+L,adult,0.4,4,ydata_profiling,15,1,0,0,14,[]
+L,adult,0.7,0,ydata_profiling,15,1,1,0,14,"[""derived_income_score""]"
+L,adult,0.7,1,ydata_profiling,15,1,1,0,14,"[""derived_income_score""]"
+L,adult,0.7,2,ydata_profiling,15,1,1,0,14,"[""derived_income_score""]"
+L,adult,0.7,3,ydata_profiling,15,1,1,0,14,"[""derived_income_score""]"
+L,adult,0.7,4,ydata_profiling,15,1,1,0,14,"[""derived_income_score""]"
+L,adult,0.95,0,ydata_profiling,15,1,1,0,14,"[""derived_income_score""]"
+L,adult,0.95,1,ydata_profiling,15,1,1,0,14,"[""derived_income_score""]"
+L,adult,0.95,2,ydata_profiling,15,1,1,0,14,"[""derived_income_score""]"
+L,adult,0.95,3,ydata_profiling,15,1,1,0,14,"[""derived_income_score""]"
+L,adult,0.95,4,ydata_profiling,15,1,1,0,14,"[""derived_income_score""]"
+L,german,0.2,0,ydata_profiling,10,1,0,0,9,[]
+L,german,0.2,1,ydata_profiling,10,1,0,0,9,[]
+L,german,0.2,2,ydata_profiling,10,1,0,0,9,[]
+L,german,0.2,3,ydata_profiling,10,1,0,0,9,[]
+L,german,0.2,4,ydata_profiling,10,1,0,0,9,[]
+L,german,0.3,0,ydata_profiling,10,1,0,0,9,[]
+L,german,0.3,1,ydata_profiling,10,1,0,0,9,[]
+L,german,0.3,2,ydata_profiling,10,1,0,0,9,[]
+L,german,0.3,3,ydata_profiling,10,1,0,0,9,[]
+L,german,0.3,4,ydata_profiling,10,1,0,0,9,[]
+L,german,0.4,0,ydata_profiling,10,1,0,0,9,[]
+L,german,0.4,1,ydata_profiling,10,1,0,0,9,[]
+L,german,0.4,2,ydata_profiling,10,1,0,0,9,[]
+L,german,0.4,3,ydata_profiling,10,1,0,0,9,[]
+L,german,0.4,4,ydata_profiling,10,1,0,0,9,[]
+L,german,0.7,0,ydata_profiling,10,1,1,0,9,"[""repayment_score""]"
+L,german,0.7,1,ydata_profiling,10,1,1,0,9,"[""repayment_score""]"
+L,german,0.7,2,ydata_profiling,10,1,1,0,9,"[""repayment_score""]"
+L,german,0.7,3,ydata_profiling,10,1,1,0,9,"[""repayment_score""]"
+L,german,0.7,4,ydata_profiling,10,1,1,0,9,"[""repayment_score""]"
+L,german,0.95,0,ydata_profiling,10,1,1,0,9,"[""repayment_score""]"
+L,german,0.95,1,ydata_profiling,10,1,1,0,9,"[""repayment_score""]"
+L,german,0.95,2,ydata_profiling,10,1,1,0,9,"[""repayment_score""]"
+L,german,0.95,3,ydata_profiling,10,1,1,0,9,"[""repayment_score""]"
+L,german,0.95,4,ydata_profiling,10,1,1,0,9,"[""repayment_score""]"
+R,bank,,0,ydata_profiling,20,1,0,0,19,[]
+R,bank,,1,ydata_profiling,20,1,0,0,19,[]
+R,bank,,2,ydata_profiling,20,1,0,0,19,[]
+R,bank,,3,ydata_profiling,20,1,0,0,19,[]
+R,bank,,4,ydata_profiling,20,1,0,0,19,[]
+C,compas,,0,ydata_profiling,42,14,4,0,28,"[""end"", ""event"", ""is_recid"", ""r_charge_degree""]"
+C,compas,,1,ydata_profiling,42,14,4,0,28,"[""end"", ""event"", ""is_recid"", ""r_charge_degree""]"
+C,compas,,2,ydata_profiling,42,14,4,0,28,"[""end"", ""event"", ""is_recid"", ""r_charge_degree""]"
+C,compas,,3,ydata_profiling,42,14,4,0,28,"[""end"", ""event"", ""is_recid"", ""r_charge_degree""]"
+C,compas,,4,ydata_profiling,42,14,4,0,28,"[""end"", ""event"", ""is_recid"", ""r_charge_degree""]"

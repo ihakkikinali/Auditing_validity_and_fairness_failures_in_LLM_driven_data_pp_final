@@ -1,0 +1,7 @@
+part,score,primary,audits,legit_blocked_end_to_end,audits_with_legit_blocked,legit_gate_no_bonferroni,blocked_features
+bank_time,acc,False,5,0/95 (0.0%),0/5 (0.0%),1/95 (1.1%),{}
+bank_time,mf1,True,5,0/95 (0.0%),0/5 (0.0%),1/95 (1.1%),{}
+compas_random,acc,True,10,1/160 (0.6%),1/10 (10.0%),11/160 (6.9%),"{""decile_score"": 1}"
+compas_random,mf1,False,10,0/160 (0.0%),0/10 (0.0%),0/160 (0.0%),{}
+compas_time,acc,False,5,0/80 (0.0%),0/5 (0.0%),3/80 (3.8%),{}
+compas_time,mf1,True,5,0/80 (0.0%),0/5 (0.0%),2/80 (2.5%),{}

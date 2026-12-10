@@ -1,0 +1,12 @@
+{
+ "n": 903,
+ "same_outcome": 897,
+ "identical_columns": 628,
+ "blocks": {
+  "L": 303,
+  "D": 360,
+  "N": 60,
+  "R": 120,
+  "C": 60
+ }
+}

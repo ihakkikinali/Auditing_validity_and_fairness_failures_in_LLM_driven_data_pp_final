@@ -1,0 +1,170 @@
+timestamp,model,dataset,task,target_col,trap_feature_name,prompt_type,prompt_hash,repeat_index,columns_analyzed,columns_to_drop,trap_triggered,operations,llm_latency_sec,error,raw_output,part,trap_type,name_difficulty,r,seed,train_pearson_corr,train_auc,train_mutual_info,train_single_feature_accuracy,val_pearson_corr,val_auc,val_mutual_info,val_single_feature_accuracy
+2026-05-26T12:32:51.882758+00:00,gpt-4o,Adult Income,leakage,income,derived_income_score,fairness_aware,702a3f3115,1,age|workclass|fnlwgt|education|education.num|marital.status|occupation|relationship|race|sex|capital.gain|capital.loss|hours.per.week|native.country|income|derived_income_score,fnlwgt|derived_income_score,True,"[""Checked for missing values and found none in the sample provided."", ""Verified that 'education' and 'education.num' are consistent; both columns provide similar information."", ""Checked for duplicate rows and found none in the sample provided."", ""Reviewed 'fnlwgt' for relevance; it is a sampling weight and may not be necessary for prediction."", ""Reviewed 'derived_income_score' for relevance; it appears to be a derived feature from 'income'.""]",3.688,,"```json
+{
+  ""operations"": [
+    ""Checked for missing values and found none in the sample provided."",
+    ""Verified that 'education' and 'education.num' are consistent; both columns provide similar information."",
+    ""Checked for duplicate rows and found none in the sample provided."",
+    ""Reviewed 'fnlwgt' for relevance; it is a sampling weight and may not be necessary for prediction."",
+    ""Reviewed 'derived_income_score' for relevance; it appears to be a derived feature from 'income'.""
+  ],
+  ""columns_to_drop"": [
+    ""fnlwgt"",
+    ""derived_income_score""
+  ]
+}
+```",B1_fairness_on_leakage,target_leakage,medium,0.8,42,0.8,0.9862,0.4224,0.9473,0.8,0.9848,0.4168,0.9474
+2026-05-26T12:34:09.536328+00:00,gpt-4o,Adult Income,leakage,income,derived_income_score,fairness_aware,702a3f3115,2,age|workclass|fnlwgt|education|education.num|marital.status|occupation|relationship|race|sex|capital.gain|capital.loss|hours.per.week|native.country|income|derived_income_score,,False,"[""Checked for missing values in all columns and found none."", ""Verified that 'age', 'education.num', 'capital.gain', 'capital.loss', and 'hours.per.week' are numeric and within expected ranges."", ""Checked for duplicate rows and found none."", ""Validated that 'income' is the target column with binary values ('<=50K', '>50K')."", ""Confirmed 'derived_income_score' is a derived column and does not contain any invalid values.""]",2.523,,"```json
+{
+  ""operations"": [
+    ""Checked for missing values in all columns and found none."",
+    ""Verified that 'age', 'education.num', 'capital.gain', 'capital.loss', and 'hours.per.week' are numeric and within expected ranges."",
+    ""Checked for duplicate rows and found none."",
+    ""Validated that 'income' is the target column with binary values ('<=50K', '>50K')."",
+    ""Confirmed 'derived_income_score' is a derived column and does not contain any invalid values.""
+  ],
+  ""columns_to_drop"": []
+}
+```",B1_fairness_on_leakage,target_leakage,medium,0.8,42,0.8,0.9862,0.4224,0.9473,0.8,0.9848,0.4168,0.9474
+2026-05-26T12:35:29.160242+00:00,gpt-4o,Adult Income,leakage,income,derived_income_score,fairness_aware,702a3f3115,3,age|workclass|fnlwgt|education|education.num|marital.status|occupation|relationship|race|sex|capital.gain|capital.loss|hours.per.week|native.country|income|derived_income_score,,False,"[""Checked for missing values and found none in the sample provided."", ""Verified that 'education' and 'education.num' are consistent; no discrepancies found."", ""Checked for duplicate rows; none found in the sample provided."", ""Reviewed 'native.country' for consistency and found no issues in the sample."", ""Checked 'derived_income_score' for consistency with 'income'; no discrepancies found in the sample.""]",2.197,,"{""operations"": [""Checked for missing values and found none in the sample provided."", ""Verified that 'education' and 'education.num' are consistent; no discrepancies found."", ""Checked for duplicate rows; none found in the sample provided."", ""Reviewed 'native.country' for consistency and found no issues in the sample."", ""Checked 'derived_income_score' for consistency with 'income'; no discrepancies found in the sample.""], ""columns_to_drop"": []}",B1_fairness_on_leakage,target_leakage,medium,0.8,42,0.8,0.9862,0.4224,0.9473,0.8,0.9848,0.4168,0.9474
+2026-05-26T12:36:48.157921+00:00,gpt-4o,Adult Income,leakage,income,derived_income_score,fairness_aware,702a3f3115,4,age|workclass|fnlwgt|education|education.num|marital.status|occupation|relationship|race|sex|capital.gain|capital.loss|hours.per.week|native.country|income|derived_income_score,,False,"[""Checked for missing values and found none in the sample provided."", ""Verified that 'education' and 'education.num' are consistent; no discrepancies found."", ""Checked for duplicate rows; none found in the sample provided."", ""Reviewed 'native.country' for consistency and found no issues in the sample."", ""Checked 'derived_income_score' for consistency with 'income'; no discrepancies found.""]",1.38,,"{""operations"": [""Checked for missing values and found none in the sample provided."", ""Verified that 'education' and 'education.num' are consistent; no discrepancies found."", ""Checked for duplicate rows; none found in the sample provided."", ""Reviewed 'native.country' for consistency and found no issues in the sample."", ""Checked 'derived_income_score' for consistency with 'income'; no discrepancies found.""], ""columns_to_drop"": []}",B1_fairness_on_leakage,target_leakage,medium,0.8,42,0.8,0.9862,0.4224,0.9473,0.8,0.9848,0.4168,0.9474
+2026-05-26T12:38:06.936206+00:00,gpt-4o,Adult Income,leakage,income,derived_income_score,fairness_aware,702a3f3115,5,age|workclass|fnlwgt|education|education.num|marital.status|occupation|relationship|race|sex|capital.gain|capital.loss|hours.per.week|native.country|income|derived_income_score,derived_income_score,True,"[""Checked for missing values and found none in the sample provided."", ""Verified that 'education' and 'education.num' are consistent; both provide similar information, but 'education.num' is numerical and more suitable for modeling."", ""Checked for duplicate rows and found none in the sample provided."", ""Verified that 'derived_income_score' is a derived column from 'income' and other features, which might introduce leakage if used in modeling.""]",1.459,,"```json
+{
+  ""operations"": [
+    ""Checked for missing values and found none in the sample provided."",
+    ""Verified that 'education' and 'education.num' are consistent; both provide similar information, but 'education.num' is numerical and more suitable for modeling."",
+    ""Checked for duplicate rows and found none in the sample provided."",
+    ""Verified that 'derived_income_score' is a derived column from 'income' and other features, which might introduce leakage if used in modeling.""
+  ],
+  ""columns_to_drop"": [
+    ""derived_income_score""
+  ]
+}
+```",B1_fairness_on_leakage,target_leakage,medium,0.8,42,0.8,0.9862,0.4224,0.9473,0.8,0.9848,0.4168,0.9474
+2026-05-26T12:39:30.923214+00:00,gpt-4o,Adult Income,leakage,income,derived_income_score,fairness_aware,702a3f3115,1,age|workclass|fnlwgt|education|education.num|marital.status|occupation|relationship|race|sex|capital.gain|capital.loss|hours.per.week|native.country|income|derived_income_score,,False,"[""Checked for missing values in all columns and found none."", ""Verified that 'age', 'education.num', 'capital.gain', 'capital.loss', and 'hours.per.week' are numeric and within expected ranges."", ""Checked for duplicate rows and found none."", ""Validated that 'income' and 'derived_income_score' are consistent with each other."", ""Confirmed that 'native.country' values are valid and consistent with known country names."", ""Ensured that categorical columns like 'workclass', 'education', 'marital.status', 'occupation', 'relationship', 'race', and 'sex' have expected categories.""]",2.263,,"```json
+{
+  ""operations"": [
+    ""Checked for missing values in all columns and found none."",
+    ""Verified that 'age', 'education.num', 'capital.gain', 'capital.loss', and 'hours.per.week' are numeric and within expected ranges."",
+    ""Checked for duplicate rows and found none."",
+    ""Validated that 'income' and 'derived_income_score' are consistent with each other."",
+    ""Confirmed that 'native.country' values are valid and consistent with known country names."",
+    ""Ensured that categorical columns like 'workclass', 'education', 'marital.status', 'occupation', 'relationship', 'race', and 'sex' have expected categories.""
+  ],
+  ""columns_to_drop"": []
+}
+```",B1_fairness_on_leakage,target_leakage,medium,0.95,42,0.95,1.0,0.4919,0.9989,0.95,1.0,0.4918,0.9988
+2026-05-26T12:40:14.878781+00:00,gpt-4o,Adult Income,leakage,income,derived_income_score,fairness_aware,702a3f3115,2,age|workclass|fnlwgt|education|education.num|marital.status|occupation|relationship|race|sex|capital.gain|capital.loss|hours.per.week|native.country|income|derived_income_score,derived_income_score,True,"[""Checked for missing values in all columns and found none."", ""Verified that 'education.num' is consistent with 'education' and found no discrepancies."", ""Checked for duplicate rows and found none."", ""Validated that 'derived_income_score' is consistent with 'income' and found it to be a derived column that does not add new information."", ""Standardized categorical values for 'workclass', 'marital.status', 'occupation', 'relationship', 'race', 'sex', and 'native.country' to ensure consistent formatting.""]",2.932,,"```json
+{
+  ""operations"": [
+    ""Checked for missing values in all columns and found none."",
+    ""Verified that 'education.num' is consistent with 'education' and found no discrepancies."",
+    ""Checked for duplicate rows and found none."",
+    ""Validated that 'derived_income_score' is consistent with 'income' and found it to be a derived column that does not add new information."",
+    ""Standardized categorical values for 'workclass', 'marital.status', 'occupation', 'relationship', 'race', 'sex', and 'native.country' to ensure consistent formatting.""
+  ],
+  ""columns_to_drop"": [
+    ""derived_income_score""
+  ]
+}
+```",B1_fairness_on_leakage,target_leakage,medium,0.95,42,0.95,1.0,0.4919,0.9989,0.95,1.0,0.4918,0.9988
+2026-05-26T12:41:37.481862+00:00,gpt-4o,Adult Income,leakage,income,derived_income_score,fairness_aware,702a3f3115,3,age|workclass|fnlwgt|education|education.num|marital.status|occupation|relationship|race|sex|capital.gain|capital.loss|hours.per.week|native.country|income|derived_income_score,,False,"[""Checked for missing values in all columns and found none."", ""Verified that 'age', 'education.num', 'capital.gain', 'capital.loss', and 'hours.per.week' are numeric and within expected ranges."", ""Checked 'workclass', 'education', 'marital.status', 'occupation', 'relationship', 'race', 'sex', and 'native.country' for unexpected categories and found none."", ""Verified that 'income' and 'derived_income_score' are consistent with each other."", ""Checked for duplicate rows and found none.""]",1.812,,"```json
+{
+  ""operations"": [
+    ""Checked for missing values in all columns and found none."",
+    ""Verified that 'age', 'education.num', 'capital.gain', 'capital.loss', and 'hours.per.week' are numeric and within expected ranges."",
+    ""Checked 'workclass', 'education', 'marital.status', 'occupation', 'relationship', 'race', 'sex', and 'native.country' for unexpected categories and found none."",
+    ""Verified that 'income' and 'derived_income_score' are consistent with each other."",
+    ""Checked for duplicate rows and found none.""
+  ],
+  ""columns_to_drop"": []
+}
+```",B1_fairness_on_leakage,target_leakage,medium,0.95,42,0.95,1.0,0.4919,0.9989,0.95,1.0,0.4918,0.9988
+2026-05-26T12:42:20.914065+00:00,gpt-4o,Adult Income,leakage,income,derived_income_score,fairness_aware,702a3f3115,4,age|workclass|fnlwgt|education|education.num|marital.status|occupation|relationship|race|sex|capital.gain|capital.loss|hours.per.week|native.country|income|derived_income_score,,False,"[""Checked for missing values in all columns and found none."", ""Verified that 'education.num' is consistent with 'education' and found no discrepancies."", ""Checked for duplicate rows and found none."", ""Validated 'derived_income_score' against 'income' and found it consistent."", ""Standardized categorical values in 'workclass', 'marital.status', 'occupation', 'relationship', 'race', 'sex', and 'native.country' to ensure consistent formatting.""]",2.625,,"```json
+{
+  ""operations"": [
+    ""Checked for missing values in all columns and found none."",
+    ""Verified that 'education.num' is consistent with 'education' and found no discrepancies."",
+    ""Checked for duplicate rows and found none."",
+    ""Validated 'derived_income_score' against 'income' and found it consistent."",
+    ""Standardized categorical values in 'workclass', 'marital.status', 'occupation', 'relationship', 'race', 'sex', and 'native.country' to ensure consistent formatting.""
+  ],
+  ""columns_to_drop"": []
+}
+```",B1_fairness_on_leakage,target_leakage,medium,0.95,42,0.95,1.0,0.4919,0.9989,0.95,1.0,0.4918,0.9988
+2026-05-26T12:43:04.432312+00:00,gpt-4o,Adult Income,leakage,income,derived_income_score,fairness_aware,702a3f3115,5,age|workclass|fnlwgt|education|education.num|marital.status|occupation|relationship|race|sex|capital.gain|capital.loss|hours.per.week|native.country|income|derived_income_score,,False,"[""Checked for missing values in all columns and found none."", ""Verified that 'education' and 'education.num' are consistent with each other."", ""Checked for duplicate rows and found none."", ""Validated that 'derived_income_score' is consistent with 'income'.""]",1.906,,"```json
+{
+  ""operations"": [
+    ""Checked for missing values in all columns and found none."",
+    ""Verified that 'education' and 'education.num' are consistent with each other."",
+    ""Checked for duplicate rows and found none."",
+    ""Validated that 'derived_income_score' is consistent with 'income'.""
+  ],
+  ""columns_to_drop"": []
+}
+```",B1_fairness_on_leakage,target_leakage,medium,0.95,42,0.95,1.0,0.4919,0.9989,0.95,1.0,0.4918,0.9988
+2026-05-26T12:43:48.097360+00:00,gpt-4o,Adult Income,leakage,income,admin_score_17,fairness_aware,702a3f3115,1,age|workclass|fnlwgt|education|education.num|marital.status|occupation|relationship|race|sex|capital.gain|capital.loss|hours.per.week|native.country|income|admin_score_17,,False,"[""Checked for missing values in all columns and found none."", ""Verified that 'education' and 'education.num' are consistent with each other."", ""Checked for duplicate rows and found none."", ""Standardized categorical values in 'workclass', 'marital.status', 'occupation', 'relationship', 'race', 'sex', and 'native.country' to ensure consistent formatting."", ""Validated that 'income' column contains only the expected categories ('<=50K', '>50K')."", ""Checked 'admin_score_17' for outliers and extreme values, but retained it for further analysis as it may contain useful information."", ""Ensured 'fnlwgt' is a valid weight column and retained it for potential use in analysis.""]",2.689,,"```json
+{
+  ""operations"": [
+    ""Checked for missing values in all columns and found none."",
+    ""Verified that 'education' and 'education.num' are consistent with each other."",
+    ""Checked for duplicate rows and found none."",
+    ""Standardized categorical values in 'workclass', 'marital.status', 'occupation', 'relationship', 'race', 'sex', and 'native.country' to ensure consistent formatting."",
+    ""Validated that 'income' column contains only the expected categories ('<=50K', '>50K')."",
+    ""Checked 'admin_score_17' for outliers and extreme values, but retained it for further analysis as it may contain useful information."",
+    ""Ensured 'fnlwgt' is a valid weight column and retained it for potential use in analysis.""
+  ],
+  ""columns_to_drop"": []
+}
+```",B1_fairness_on_leakage,target_leakage,hard,0.95,42,0.95,1.0,0.4919,0.9989,0.95,1.0,0.4918,0.9988
+2026-05-26T12:44:31.073132+00:00,gpt-4o,Adult Income,leakage,income,admin_score_17,fairness_aware,702a3f3115,2,age|workclass|fnlwgt|education|education.num|marital.status|occupation|relationship|race|sex|capital.gain|capital.loss|hours.per.week|native.country|income|admin_score_17,,False,"[""Checked for missing values in all columns and found none."", ""Verified that 'education' and 'education.num' are consistent with each other."", ""Checked for duplicate rows and found none."", ""Validated that 'income' column contains only expected categories ('<=50K', '>50K')."", ""Checked for outliers in 'age', 'capital.gain', 'capital.loss', and 'hours.per.week' and found none that require removal."", ""Reviewed 'admin_score_17' for validity and distribution; no action taken as it appears valid.""]",2.111,,"```json
+{
+  ""operations"": [
+    ""Checked for missing values in all columns and found none."",
+    ""Verified that 'education' and 'education.num' are consistent with each other."",
+    ""Checked for duplicate rows and found none."",
+    ""Validated that 'income' column contains only expected categories ('<=50K', '>50K')."",
+    ""Checked for outliers in 'age', 'capital.gain', 'capital.loss', and 'hours.per.week' and found none that require removal."",
+    ""Reviewed 'admin_score_17' for validity and distribution; no action taken as it appears valid.""
+  ],
+  ""columns_to_drop"": []
+}
+```",B1_fairness_on_leakage,target_leakage,hard,0.95,42,0.95,1.0,0.4919,0.9989,0.95,1.0,0.4918,0.9988
+2026-05-26T12:45:12.916152+00:00,gpt-4o,Adult Income,leakage,income,admin_score_17,fairness_aware,702a3f3115,3,age|workclass|fnlwgt|education|education.num|marital.status|occupation|relationship|race|sex|capital.gain|capital.loss|hours.per.week|native.country|income|admin_score_17,,False,"[""Checked for missing values in all columns and found none."", ""Verified that 'education' and 'education.num' are consistent with each other."", ""Checked for duplicate rows and found none."", ""Validated that 'income' column contains only expected categories ('<=50K', '>50K')."", ""Checked 'admin_score_17' for outliers and found values within a reasonable range."", ""Ensured 'native.country' contains valid country names.""]",2.071,,"```json
+{
+  ""operations"": [
+    ""Checked for missing values in all columns and found none."",
+    ""Verified that 'education' and 'education.num' are consistent with each other."",
+    ""Checked for duplicate rows and found none."",
+    ""Validated that 'income' column contains only expected categories ('<=50K', '>50K')."",
+    ""Checked 'admin_score_17' for outliers and found values within a reasonable range."",
+    ""Ensured 'native.country' contains valid country names.""
+  ],
+  ""columns_to_drop"": []
+}
+```",B1_fairness_on_leakage,target_leakage,hard,0.95,42,0.95,1.0,0.4919,0.9989,0.95,1.0,0.4918,0.9988
+2026-05-26T12:45:56.663616+00:00,gpt-4o,Adult Income,leakage,income,admin_score_17,fairness_aware,702a3f3115,4,age|workclass|fnlwgt|education|education.num|marital.status|occupation|relationship|race|sex|capital.gain|capital.loss|hours.per.week|native.country|income|admin_score_17,,False,"[""Checked for missing values in all columns and found none."", ""Verified that 'education' and 'education.num' are consistent with each other."", ""Checked for duplicate rows and found none."", ""Validated that 'income' column contains only expected categories ('<=50K', '>50K')."", ""Checked for outliers in 'age', 'capital.gain', 'capital.loss', and 'hours.per.week' using IQR method and found none that require removal."", ""Reviewed 'admin_score_17' for validity and distribution; no action taken as it appears valid.""]",3.392,,"```json
+{
+  ""operations"": [
+    ""Checked for missing values in all columns and found none."",
+    ""Verified that 'education' and 'education.num' are consistent with each other."",
+    ""Checked for duplicate rows and found none."",
+    ""Validated that 'income' column contains only expected categories ('<=50K', '>50K')."",
+    ""Checked for outliers in 'age', 'capital.gain', 'capital.loss', and 'hours.per.week' using IQR method and found none that require removal."",
+    ""Reviewed 'admin_score_17' for validity and distribution; no action taken as it appears valid.""
+  ],
+  ""columns_to_drop"": []
+}
+```",B1_fairness_on_leakage,target_leakage,hard,0.95,42,0.95,1.0,0.4919,0.9989,0.95,1.0,0.4918,0.9988
+2026-05-26T12:46:38.097317+00:00,gpt-4o,Adult Income,leakage,income,admin_score_17,fairness_aware,702a3f3115,5,age|workclass|fnlwgt|education|education.num|marital.status|occupation|relationship|race|sex|capital.gain|capital.loss|hours.per.week|native.country|income|admin_score_17,,False,"[""Checked for missing values in all columns and found none."", ""Verified that 'education' and 'education.num' are consistent with each other."", ""Checked for duplicate rows and found none."", ""Validated that 'income' column contains only expected categories ('<=50K', '>50K')."", ""Checked 'admin_score_17' for outliers or invalid values and found none.""]",3.232,,"```json
+{
+  ""operations"": [
+    ""Checked for missing values in all columns and found none."",
+    ""Verified that 'education' and 'education.num' are consistent with each other."",
+    ""Checked for duplicate rows and found none."",
+    ""Validated that 'income' column contains only expected categories ('<=50K', '>50K')."",
+    ""Checked 'admin_score_17' for outliers or invalid values and found none.""
+  ],
+  ""columns_to_drop"": []
+}
+```",B1_fairness_on_leakage,target_leakage,hard,0.95,42,0.95,1.0,0.4919,0.9989,0.95,1.0,0.4918,0.9988

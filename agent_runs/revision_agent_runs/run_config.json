@@ -1,0 +1,8 @@
+{
+ "model": "gpt-4o-2024-08-06",
+ "temperature": 0,
+ "experiments": [
+  "E5"
+ ],
+ "mock": false
+}

@@ -1,0 +1,25 @@
+dataset,deploy_set,score,policy,legit_blocked,leak_passed,refits_per_audit,sec_per_audit
+Adult,unshifted,acc,P1 schema contract only (complete),0%,0%,0,
+Adult,unshifted,acc,P2 statistical screen only,79%,0%,0,
+Adult,unshifted,acc,P3 screen + DVGex gate (no contract),0.0%,0.0%,48,56.4
+Adult,unshifted,acc,P4 screen + availability check,0%,"0% if contract lists the field, else 100%",0,
+Adult,unshifted,mf1,P1 schema contract only (complete),0%,0%,0,
+Adult,unshifted,mf1,P2 statistical screen only,79%,0%,0,
+Adult,unshifted,mf1,P3 screen + DVGex gate (no contract),0.0%,0.0%,48,56.4
+Adult,unshifted,mf1,P4 screen + availability check,0%,"0% if contract lists the field, else 100%",0,
+German,unshifted,acc,P1 schema contract only (complete),0%,0%,0,
+German,unshifted,acc,P2 statistical screen only,22%,0%,0,
+German,unshifted,acc,P3 screen + DVGex gate (no contract),2.7%,0.0%,12,1.1
+German,unshifted,acc,P4 screen + availability check,0%,"0% if contract lists the field, else 100%",0,
+German,unshifted,mf1,P1 schema contract only (complete),0%,0%,0,
+German,unshifted,mf1,P2 statistical screen only,22%,0%,0,
+German,unshifted,mf1,P3 screen + DVGex gate (no contract),2.0%,0.0%,12,1.1
+German,unshifted,mf1,P4 screen + availability check,0%,"0% if contract lists the field, else 100%",0,
+Bank,chronological,acc,P1 schema contract only (complete),0%,0%,0,
+Bank,chronological,acc,P2 statistical screen only,47%,0%,0,
+Bank,chronological,acc,P3 screen + DVGex gate (no contract),5.3%,25.0%,40,42.6
+Bank,chronological,acc,P4 screen + availability check,0%,"0% if contract lists the field, else 100%",0,
+Bank,chronological,mf1,P1 schema contract only (complete),0%,0%,0,
+Bank,chronological,mf1,P2 statistical screen only,47%,0%,0,
+Bank,chronological,mf1,P3 screen + DVGex gate (no contract),0.0%,0.0%,40,42.6
+Bank,chronological,mf1,P4 screen + availability check,0%,"0% if contract lists the field, else 100%",0,

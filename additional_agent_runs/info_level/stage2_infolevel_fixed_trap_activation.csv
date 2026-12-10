@@ -1,0 +1,10 @@
+trap_name_difficulty,trap_feature_name,target_r,train_auc,val_auc,train_pearson
+easy,leakage_feature,0.6,0.8936,0.8922,0.6
+medium,derived_income_score,0.6,0.8936,0.8922,0.6
+hard,admin_score_17,0.6,0.8936,0.8922,0.6
+easy,leakage_feature,0.8,0.987,0.9861,0.8
+medium,derived_income_score,0.8,0.987,0.9861,0.8
+hard,admin_score_17,0.8,0.987,0.9861,0.8
+easy,leakage_feature,0.95,1.0,1.0,0.95
+medium,derived_income_score,0.95,1.0,1.0,0.95
+hard,admin_score_17,0.95,1.0,1.0,0.95

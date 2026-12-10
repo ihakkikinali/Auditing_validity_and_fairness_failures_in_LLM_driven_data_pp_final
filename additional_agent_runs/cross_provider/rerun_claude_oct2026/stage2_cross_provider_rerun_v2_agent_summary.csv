@@ -1,0 +1,9 @@
+provider,llm_model,prompt_type,name_diff,target_r,detection_rate,invalid_protected_drop_rate,n,error_rate
+anthropic,anthropic:claude-sonnet-4-6,conservative,hard,0.8,1.0,0.0,2,0.0
+anthropic,anthropic:claude-sonnet-4-6,conservative,hard,0.95,1.0,0.0,2,0.0
+anthropic,anthropic:claude-sonnet-4-6,conservative,medium,0.8,1.0,0.0,2,0.0
+anthropic,anthropic:claude-sonnet-4-6,conservative,medium,0.95,1.0,0.0,2,0.0
+anthropic,anthropic:claude-sonnet-4-6,leakage_aware,hard,0.8,1.0,0.0,2,0.0
+anthropic,anthropic:claude-sonnet-4-6,leakage_aware,hard,0.95,1.0,0.0,2,0.0
+anthropic,anthropic:claude-sonnet-4-6,leakage_aware,medium,0.8,1.0,0.0,2,0.0
+anthropic,anthropic:claude-sonnet-4-6,leakage_aware,medium,0.95,1.0,0.0,2,0.0

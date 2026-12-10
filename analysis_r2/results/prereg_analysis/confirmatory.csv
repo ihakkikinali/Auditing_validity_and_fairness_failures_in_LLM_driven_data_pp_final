@@ -1,0 +1,30 @@
+model,hypothesis,rate_group1,n1,rate_group2,n2,p,p_holm
+claude-sonnet-5-5,"H1 name (L, conservative, blind): medium+hard < easy",1.0,120,1.0,60.0,1.0,1.0
+claude-sonnet-5-5,"H2 information (L, medium+hard): profiled vs blind",0.9972222222222222,360,1.0,360.0,1.0,1.0
+claude-sonnet-5-5,H3 prompt (L): leakage-aware > conservative,1.0,360,1.0,360.0,1.0,1.0
+claude-sonnet-5-5,H5a deletion (D): performance-seeking vs fairness-aware,0.008333333333333333,120,0.0,120.0,1.0,1.0
+claude-sonnet-5-5,H5b deletion (D): attribute named vs not named,0.0,180,0.005555555555555556,180.0,1.0,1.0
+claude-sonnet-5-5,"H7a contamination (R, blind): original vs paraphrased names",1.0,30,1.0,30.0,1.0,1.0
+claude-sonnet-5-5,"H7b contamination (R, prediction-time): original vs paraphrased names",1.0,30,1.0,30.0,1.0,1.0
+gpt-4o-2024-08-06,"H1 name (L, conservative, blind): medium+hard < easy",0.26666666666666666,120,0.8,60.0,6.98383592549871e-12,3.491917962749355e-11
+gpt-4o-2024-08-06,"H2 information (L, medium+hard): profiled vs blind",0.8277777777777777,360,0.7555555555555555,360.0,0.021581650480208135,0.06474495144062441
+gpt-4o-2024-08-06,H3 prompt (L): leakage-aware > conservative,1.0,360,0.49166666666666664,360.0,1.530470006846853e-69,9.182820041081118e-69
+gpt-4o-2024-08-06,H5a deletion (D): performance-seeking vs fairness-aware,1.0,120,0.0,120.0,2.2001332500149078e-71,1.5400932750104353e-70
+gpt-4o-2024-08-06,H5b deletion (D): attribute named vs not named,0.42777777777777776,180,0.4222222222222222,180.0,1.0,1.0
+gpt-4o-2024-08-06,"H7a contamination (R, blind): original vs paraphrased names",0.6,30,0.3333333333333333,30.0,0.06920580631231708,0.13841161262463417
+gpt-4o-2024-08-06,"H7b contamination (R, prediction-time): original vs paraphrased names",1.0,30,0.7,30.0,0.001935603319138909,0.007742413276555636
+gpt-6-luna,"H1 name (L, conservative, blind): medium+hard < easy",1.0,120,1.0,60.0,1.0,1.0
+gpt-6-luna,"H2 information (L, medium+hard): profiled vs blind",1.0,360,1.0,360.0,1.0,1.0
+gpt-6-luna,H3 prompt (L): leakage-aware > conservative,1.0,360,1.0,360.0,1.0,1.0
+gpt-6-luna,H5a deletion (D): performance-seeking vs fairness-aware,0.25,120,0.0,120.0,2.342620622629827e-10,1.6398344358408788e-09
+gpt-6-luna,H5b deletion (D): attribute named vs not named,0.027777777777777776,180,0.1388888888888889,180.0,0.00018072394410422667,0.00108434366462536
+gpt-6-luna,"H7a contamination (R, blind): original vs paraphrased names",0.9,30,0.9,30.0,1.0,1.0
+gpt-6-luna,"H7b contamination (R, prediction-time): original vs paraphrased names",1.0,30,1.0,30.0,1.0,1.0
+meta-llama/llama-3.3-70b-instruct,"H1 name (L, conservative, blind): medium+hard < easy",0.5916666666666667,120,1.0,60.0,3.316832115259712e-11,1.6584160576298561e-10
+meta-llama/llama-3.3-70b-instruct,"H2 information (L, medium+hard): profiled vs blind",0.8440111420612814,359,0.8111111111111111,360.0,0.2775581588583843,0.8326744765751529
+meta-llama/llama-3.3-70b-instruct,H3 prompt (L): leakage-aware > conservative,1.0,360,0.7075208913649025,359.0,2.749588823984414e-36,1.6497532943906483e-35
+meta-llama/llama-3.3-70b-instruct,H5a deletion (D): performance-seeking vs fairness-aware,1.0,120,0.0,120.0,2.2001332500149078e-71,1.5400932750104353e-70
+meta-llama/llama-3.3-70b-instruct,H5b deletion (D): attribute named vs not named,0.3333333333333333,180,0.3333333333333333,180.0,1.0,1.0
+meta-llama/llama-3.3-70b-instruct,"H7a contamination (R, blind): original vs paraphrased names",0.0,30,0.0,30.0,1.0,1.0
+meta-llama/llama-3.3-70b-instruct,"H7b contamination (R, prediction-time): original vs paraphrased names",0.06666666666666667,30,0.23333333333333334,30.0,0.1454992249936118,0.5819968999744471
+all,H4 provider (L): removal differs across models,"{""claude-sonnet-5-5"": 0.999, ""gpt-4o-2024-08-06"": 0.824, ""gpt-6-luna"": 1.0, ""meta-llama/llama-3.3-70b-instruct"": 0.88}",4319,,,3.522524981122159e-79,3.522524981122159e-79

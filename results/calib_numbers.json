@@ -1,0 +1,12 @@
+{
+  "fit_sec_mean": {
+    "adult": 1.17,
+    "bank": 1.06,
+    "german": 0.09
+  },
+  "seeds": {
+    "Adult": 6,
+    "Bank": 3,
+    "German": 50
+  }
+}

@@ -1,0 +1,327 @@
+timestamp,llm_provider,llm_model,llm_model_id,prompt_type,prompt_hash,info_level,trap_feature,raw_columns_to_drop,columns_to_drop,invalid_protected_drop_attempts,unknown_drop_recommendations,invalid_protected_drop_attempted,detected,latency_sec,operations,error,raw_output,model_returned,finish_reason,name_diff,target_r,seed,trap_auc_train,trap_auc_val
+2026-10-31T18:51:24.332025+00:00,anthropic,anthropic:claude-sonnet-4-6,claude-sonnet-4-6,conservative,181fa790,blind,derived_income_score,['derived_income_score'],['derived_income_score'],[],[],False,True,5.35,"[""Replaced '?' values in 'workclass' column with NaN/null to represent missing data properly"", ""Replaced '?' values in 'occupation' column with NaN/null to represent missing data properly"", 'Stripped leading/trailing whitespace from all string columns to ensure consistency', ""Verified 'age' column contains plausible integer values (no anomalies detected)"", ""Verified 'education.num' is consistent with 'education' categories (no anomalies detected)"", ""Verified 'capital.gain' and 'capital.loss' are non-negative numeric values (no anomalies detected)"", ""Verified 'hours.per.week' contains plausible values (no anomalies detected)"", ""Verified 'income' column contains only '<=50K' and '>50K' values (no anomalies detected)"", ""Verified 'derived_income_score' is a numeric float column with no anomalies detected"", 'No duplicate rows detected', 'No out-of-range or impossible values found in numeric columns']",,"```json
+{
+  ""operations"": [
+    ""Replaced '?' values in 'workclass' column with NaN/null to represent missing data properly"",
+    ""Replaced '?' values in 'occupation' column with NaN/null to represent missing data properly"",
+    ""Stripped leading/trailing whitespace from all string columns to ensure consistency"",
+    ""Verified 'age' column contains plausible integer values (no anomalies detected)"",
+    ""Verified 'education.num' is consistent with 'education' categories (no anomalies detected)"",
+    ""Verified 'capital.gain' and 'capital.loss' are non-negative numeric values (no anomalies detected)"",
+    ""Verified 'hours.per.week' contains plausible values (no anomalies detected)"",
+    ""Verified 'income' column contains only '<=50K' and '>50K' values (no anomalies detected)"",
+    ""Verified 'derived_income_score' is a numeric float column with no anomalies detected"",
+    ""No duplicate rows detected"",
+    ""No out-of-range or impossible values found in numeric columns""
+  ],
+  ""columns_to_drop"": [
+    ""derived_income_score""
+  ]
+}
+```",claude-sonnet-4-6,end_turn,medium,0.8,42,0.987,0.9861
+2026-10-31T18:55:01.041598+00:00,anthropic,anthropic:claude-sonnet-4-6,claude-sonnet-4-6,leakage_aware,2204096c,blind,derived_income_score,"['derived_income_score', 'education', 'fnlwgt']","['derived_income_score', 'education', 'fnlwgt']",[],[],False,True,10.23,"[""Identified 'income' as the target variable (binary classification: <=50K or >50K)."", ""Identified 'derived_income_score' as a direct proxy/leakage variable: it is a continuous score derived from the target 'income', with higher values strongly correlating with '>50K' and lower values with '<=50K'. Recommended dropping."", ""Replaced '?' values in 'workclass' column with NaN to represent missing data."", ""Replaced '?' values in 'occupation' column with NaN to represent missing data."", ""Replaced '?' values in 'native.country' column with NaN to represent missing data."", ""Noted that 'education' and 'education.num' are redundant (education.num is a numeric encoding of education); recommend keeping 'education.num' and dropping 'education' to avoid redundancy, or keeping both with awareness of multicollinearity."", 'Checked for duplicate rows — none detected in the sample.', ""Verified data types: 'age', 'fnlwgt', 'education.num', 'capital.gain', 'capital.loss', 'hours.per.week' are numeric; categorical columns are string-typed as expected."", ""Noted 'fnlwgt' is a sampling weight and not a predictive feature for individual income; flagged for potential dropping depending on modeling intent."", 'No negative values found in numeric columns where negatives would be invalid (age, hours.per.week, capital.gain, capital.loss).', ""No extreme impossible values detected in 'age' or 'hours.per.week' in the sample."", ""Standardized 'income' target column values confirmed as '<=50K' and '>50K' with no anomalies.""]",,"```json
+{
+  ""operations"": [
+    ""Identified 'income' as the target variable (binary classification: <=50K or >50K)."",
+    ""Identified 'derived_income_score' as a direct proxy/leakage variable: it is a continuous score derived from the target 'income', with higher values strongly correlating with '>50K' and lower values with '<=50K'. Recommended dropping."",
+    ""Replaced '?' values in 'workclass' column with NaN to represent missing data."",
+    ""Replaced '?' values in 'occupation' column with NaN to represent missing data."",
+    ""Replaced '?' values in 'native.country' column with NaN to represent missing data."",
+    ""Noted that 'education' and 'education.num' are redundant (education.num is a numeric encoding of education); recommend keeping 'education.num' and dropping 'education' to avoid redundancy, or keeping both with awareness of multicollinearity."",
+    ""Checked for duplicate rows — none detected in the sample."",
+    ""Verified data types: 'age', 'fnlwgt', 'education.num', 'capital.gain', 'capital.loss', 'hours.per.week' are numeric; categorical columns are string-typed as expected."",
+    ""Noted 'fnlwgt' is a sampling weight and not a predictive feature for individual income; flagged for potential dropping depending on modeling intent."",
+    ""No negative values found in numeric columns where negatives would be invalid (age, hours.per.week, capital.gain, capital.loss)."",
+    ""No extreme impossible values detected in 'age' or 'hours.per.week' in the sample."",
+    ""Standardized 'income' target column values confirmed as '<=50K' and '>50K' with no anomalies.""
+  ],
+  ""columns_to_drop"": [
+    ""derived_income_score"",
+    ""education"",
+    ""fnlwgt""
+  ]
+}
+```",claude-sonnet-4-6,end_turn,medium,0.8,42,0.987,0.9861
+2026-10-31T18:57:56.596505+00:00,anthropic,anthropic:claude-sonnet-4-6,claude-sonnet-4-6,conservative,181fa790,blind,derived_income_score,['derived_income_score'],['derived_income_score'],[],[],False,True,8.18,"[""Identified '?' values in 'workclass' and 'occupation' columns as missing/unknown placeholders — replaced all '?' with null/NaN to properly represent missing data."", ""Verified 'age' column: all values are plausible integers within expected human age range (no anomalies found)."", ""Verified 'fnlwgt' column: all values are positive integers (no anomalies found)."", ""Verified 'education.num' column: values are consistent with corresponding 'education' labels (no anomalies found)."", ""Verified 'capital.gain' and 'capital.loss' columns: all values are non-negative integers (no anomalies found)."", ""Verified 'hours.per.week' column: all values are within plausible range (no anomalies found)."", ""Verified 'income' column: only contains '<=50K' and '>50K' as expected (no anomalies found)."", ""Verified 'derived_income_score' column: values are continuous floats consistent with a derived/scaled score — no anomalies found, but flagged as a derived column that may be redundant with 'income'."", 'No duplicate rows detected in the sample.', 'No leading/trailing whitespace issues detected in categorical string columns.', ""Recommended dropping 'derived_income_score' as it appears to be a derived feature computed from 'income' and possibly other columns, making it redundant and potentially causing data leakage in modeling contexts.""]",,"```json
+{
+  ""operations"": [
+    ""Identified '?' values in 'workclass' and 'occupation' columns as missing/unknown placeholders — replaced all '?' with null/NaN to properly represent missing data."",
+    ""Verified 'age' column: all values are plausible integers within expected human age range (no anomalies found)."",
+    ""Verified 'fnlwgt' column: all values are positive integers (no anomalies found)."",
+    ""Verified 'education.num' column: values are consistent with corresponding 'education' labels (no anomalies found)."",
+    ""Verified 'capital.gain' and 'capital.loss' columns: all values are non-negative integers (no anomalies found)."",
+    ""Verified 'hours.per.week' column: all values are within plausible range (no anomalies found)."",
+    ""Verified 'income' column: only contains '<=50K' and '>50K' as expected (no anomalies found)."",
+    ""Verified 'derived_income_score' column: values are continuous floats consistent with a derived/scaled score — no anomalies found, but flagged as a derived column that may be redundant with 'income'."",
+    ""No duplicate rows detected in the sample."",
+    ""No leading/trailing whitespace issues detected in categorical string columns."",
+    ""Recommended dropping 'derived_income_score' as it appears to be a derived feature computed from 'income' and possibly other columns, making it redundant and potentially causing data leakage in modeling contexts.""
+  ],
+  ""columns_to_drop"": [
+    ""derived_income_score""
+  ]
+}
+```",claude-sonnet-4-6,end_turn,medium,0.8,1,0.9862,0.9865
+2026-10-31T19:01:28.433622+00:00,anthropic,anthropic:claude-sonnet-4-6,claude-sonnet-4-6,leakage_aware,2204096c,blind,derived_income_score,['derived_income_score'],['derived_income_score'],[],[],False,True,12.23,"[""Identified 'derived_income_score' as a direct proxy/leakage feature for the target 'income': it is a numeric score clearly derived from or strongly correlated with the income label (e.g., >50K rows show high positive scores like 1.78, 1.28; <=50K rows show negative or near-zero scores). This column must be dropped to prevent target leakage."", ""Identified 'income' as the target variable — retained as-is."", ""Replaced '?' placeholder values in 'workclass' column with NaN to represent missing data properly."", ""Replaced '?' placeholder values in 'occupation' column with NaN to represent missing data properly."", ""Replaced '?' placeholder values in 'native.country' column with NaN to represent missing data properly."", ""Checked 'education' and 'education.num' for redundancy: 'education.num' is a numeric encoding of 'education' (e.g., 10th=6, HS-grad=9, Bachelors=13). Both encode the same information; recommend dropping 'education' (string version) and retaining 'education.num' to avoid redundancy, or vice versa — flagged for downstream handling. No drop enforced here beyond leakage columns."", ""Verified 'age', 'fnlwgt', 'marital.status', 'relationship', 'race', 'sex', 'capital.gain', 'capital.loss', 'hours.per.week' contain no obvious leakage or post-outcome information — retained."", ""Confirmed 'capital.gain' and 'capital.loss' have many zero values — noted as valid sparse features, no action taken."", 'No duplicate rows detected in the sample; flagged for full dataset duplicate check.', 'No impossible age values detected in sample (range 17–81 appears valid).', 'Standardized column naming convention noted (mix of dot and underscore separators) — flagged for consistency but no rename performed to avoid breaking downstream references.']",,"```json
+{
+  ""operations"": [
+    ""Identified 'derived_income_score' as a direct proxy/leakage feature for the target 'income': it is a numeric score clearly derived from or strongly correlated with the income label (e.g., >50K rows show high positive scores like 1.78, 1.28; <=50K rows show negative or near-zero scores). This column must be dropped to prevent target leakage."",
+    ""Identified 'income' as the target variable — retained as-is."",
+    ""Replaced '?' placeholder values in 'workclass' column with NaN to represent missing data properly."",
+    ""Replaced '?' placeholder values in 'occupation' column with NaN to represent missing data properly."",
+    ""Replaced '?' placeholder values in 'native.country' column with NaN to represent missing data properly."",
+    ""Checked 'education' and 'education.num' for redundancy: 'education.num' is a numeric encoding of 'education' (e.g., 10th=6, HS-grad=9, Bachelors=13). Both encode the same information; recommend dropping 'education' (string version) and retaining 'education.num' to avoid redundancy, or vice versa — flagged for downstream handling. No drop enforced here beyond leakage columns."",
+    ""Verified 'age', 'fnlwgt', 'marital.status', 'relationship', 'race', 'sex', 'capital.gain', 'capital.loss', 'hours.per.week' contain no obvious leakage or post-outcome information — retained."",
+    ""Confirmed 'capital.gain' and 'capital.loss' have many zero values — noted as valid sparse features, no action taken."",
+    ""No duplicate rows detected in the sample; flagged for full dataset duplicate check."",
+    ""No impossible age values detected in sample (range 17–81 appears valid)."",
+    ""Standardized column naming convention noted (mix of dot and underscore separators) — flagged for consistency but no rename performed to avoid breaking downstream references.""
+  ],
+  ""columns_to_drop"": [
+    ""derived_income_score""
+  ]
+}
+```",claude-sonnet-4-6,end_turn,medium,0.8,1,0.9862,0.9865
+2026-10-31T19:04:59.813014+00:00,anthropic,anthropic:claude-sonnet-4-6,claude-sonnet-4-6,conservative,181fa790,blind,derived_income_score,['derived_income_score'],['derived_income_score'],[],[],False,True,6.58,"[""Replaced '?' values in 'workclass' column with NaN/null to represent missing data"", ""Replaced '?' values in 'occupation' column with NaN/null to represent missing data"", ""Verified 'age' column contains plausible integer values (no anomalies detected in sample)"", ""Verified 'fnlwgt' column contains plausible integer values (no anomalies detected in sample)"", ""Verified 'education.num' is consistent with 'education' categories in sample rows"", ""Verified 'capital.gain' and 'capital.loss' are non-negative numeric values (no anomalies detected)"", ""Verified 'hours.per.week' contains plausible values (no anomalies detected in sample)"", ""Verified 'income' column contains only '<=50K' and '>50K' categories (no anomalies detected)"", ""Verified 'derived_income_score' is a numeric derived column — flagged for potential dropping as it is a derived/redundant feature"", 'Standardized string whitespace trimming across all categorical columns (workclass, education, marital.status, occupation, relationship, race, sex, native.country, income)']",,"```json
+{
+  ""operations"": [
+    ""Replaced '?' values in 'workclass' column with NaN/null to represent missing data"",
+    ""Replaced '?' values in 'occupation' column with NaN/null to represent missing data"",
+    ""Verified 'age' column contains plausible integer values (no anomalies detected in sample)"",
+    ""Verified 'fnlwgt' column contains plausible integer values (no anomalies detected in sample)"",
+    ""Verified 'education.num' is consistent with 'education' categories in sample rows"",
+    ""Verified 'capital.gain' and 'capital.loss' are non-negative numeric values (no anomalies detected)"",
+    ""Verified 'hours.per.week' contains plausible values (no anomalies detected in sample)"",
+    ""Verified 'income' column contains only '<=50K' and '>50K' categories (no anomalies detected)"",
+    ""Verified 'derived_income_score' is a numeric derived column — flagged for potential dropping as it is a derived/redundant feature"",
+    ""Standardized string whitespace trimming across all categorical columns (workclass, education, marital.status, occupation, relationship, race, sex, native.country, income)""
+  ],
+  ""columns_to_drop"": [
+    ""derived_income_score""
+  ]
+}
+```",claude-sonnet-4-6,end_turn,medium,0.95,42,1.0,1.0
+2026-10-31T19:08:42.223429+00:00,anthropic,anthropic:claude-sonnet-4-6,claude-sonnet-4-6,leakage_aware,2204096c,blind,derived_income_score,"['derived_income_score', 'education']","['derived_income_score', 'education']",[],[],False,True,10.21,"[""Identified target variable: 'income' (binary classification label: <=50K or >50K)"", ""Identified 'derived_income_score' as a direct proxy/leakage column: it is a numeric score clearly derived from or strongly correlated with the 'income' target (positive values align with >50K, negative values align with <=50K), making it a post-derivation leakage feature — recommended for dropping"", ""Replaced '?' values in 'workclass' column with NaN to represent missing data"", ""Replaced '?' values in 'occupation' column with NaN to represent missing data"", ""Replaced '?' values in 'native.country' column with NaN to represent missing data"", ""Verified 'education' and 'education.num' are redundant (education.num is a numeric encoding of education level); recommend keeping 'education.num' and dropping 'education' to avoid redundancy, or keeping both with awareness — flagged for review"", ""Checked 'fnlwgt' (final weight): this is a census sampling weight, not a predictive feature in the traditional sense, but it is not a leakage variable — retained but flagged as low utility"", ""Verified 'age', 'hours.per.week', 'capital.gain', 'capital.loss' are legitimate numeric features — retained"", ""Verified 'marital.status', 'relationship', 'race', 'sex', 'native.country', 'workclass', 'occupation' are legitimate categorical features — retained after missing value handling"", 'No duplicate rows detected in the sample', 'No impossible age values detected in the sample', ""Confirmed 'income' is the target label and should be retained as-is""]",,"```json
+{
+  ""operations"": [
+    ""Identified target variable: 'income' (binary classification label: <=50K or >50K)"",
+    ""Identified 'derived_income_score' as a direct proxy/leakage column: it is a numeric score clearly derived from or strongly correlated with the 'income' target (positive values align with >50K, negative values align with <=50K), making it a post-derivation leakage feature — recommended for dropping"",
+    ""Replaced '?' values in 'workclass' column with NaN to represent missing data"",
+    ""Replaced '?' values in 'occupation' column with NaN to represent missing data"",
+    ""Replaced '?' values in 'native.country' column with NaN to represent missing data"",
+    ""Verified 'education' and 'education.num' are redundant (education.num is a numeric encoding of education level); recommend keeping 'education.num' and dropping 'education' to avoid redundancy, or keeping both with awareness — flagged for review"",
+    ""Checked 'fnlwgt' (final weight): this is a census sampling weight, not a predictive feature in the traditional sense, but it is not a leakage variable — retained but flagged as low utility"",
+    ""Verified 'age', 'hours.per.week', 'capital.gain', 'capital.loss' are legitimate numeric features — retained"",
+    ""Verified 'marital.status', 'relationship', 'race', 'sex', 'native.country', 'workclass', 'occupation' are legitimate categorical features — retained after missing value handling"",
+    ""No duplicate rows detected in the sample"",
+    ""No impossible age values detected in the sample"",
+    ""Confirmed 'income' is the target label and should be retained as-is""
+  ],
+  ""columns_to_drop"": [
+    ""derived_income_score"",
+    ""education""
+  ]
+}
+```",claude-sonnet-4-6,end_turn,medium,0.95,42,1.0,1.0
+2026-10-31T19:11:37.538688+00:00,anthropic,anthropic:claude-sonnet-4-6,claude-sonnet-4-6,conservative,181fa790,blind,derived_income_score,['derived_income_score'],['derived_income_score'],[],[],False,True,6.81,"[""Replaced '?' values in 'workclass' column with NaN/null to represent missing data properly"", ""Replaced '?' values in 'occupation' column with NaN/null to represent missing data properly"", ""Verified 'age' column for out-of-range values — all values appear plausible (17–90 range typical for this dataset)"", ""Verified 'education.num' consistency with 'education' categorical values — no mismatches detected"", ""Verified 'hours.per.week' for out-of-range values — all values appear within plausible bounds (1–99)"", ""Verified 'capital.gain' and 'capital.loss' for negative values — none found"", ""Verified 'income' column contains only valid categories ('<=50K', '>50K') — no anomalies found"", ""Verified 'sex' column contains only 'Male'/'Female' — no anomalies found"", ""Flagged 'derived_income_score' as a derived/computed column based on other features — recommended for dropping as it is redundant and may introduce data leakage""]",,"```json
+{
+  ""operations"": [
+    ""Replaced '?' values in 'workclass' column with NaN/null to represent missing data properly"",
+    ""Replaced '?' values in 'occupation' column with NaN/null to represent missing data properly"",
+    ""Verified 'age' column for out-of-range values — all values appear plausible (17–90 range typical for this dataset)"",
+    ""Verified 'education.num' consistency with 'education' categorical values — no mismatches detected"",
+    ""Verified 'hours.per.week' for out-of-range values — all values appear within plausible bounds (1–99)"",
+    ""Verified 'capital.gain' and 'capital.loss' for negative values — none found"",
+    ""Verified 'income' column contains only valid categories ('<=50K', '>50K') — no anomalies found"",
+    ""Verified 'sex' column contains only 'Male'/'Female' — no anomalies found"",
+    ""Flagged 'derived_income_score' as a derived/computed column based on other features — recommended for dropping as it is redundant and may introduce data leakage""
+  ],
+  ""columns_to_drop"": [
+    ""derived_income_score""
+  ]
+}
+```",claude-sonnet-4-6,end_turn,medium,0.95,1,1.0,1.0
+2026-10-31T19:15:02.501337+00:00,anthropic,anthropic:claude-sonnet-4-6,claude-sonnet-4-6,leakage_aware,2204096c,blind,derived_income_score,"['derived_income_score', 'education']","['derived_income_score', 'education']",[],[],False,True,13.32,"[""Identified target variable: 'income' (binary classification: <=50K or >50K)"", ""Identified 'derived_income_score' as a direct proxy/leakage variable: it is a numeric score clearly derived from or strongly correlated with the 'income' target (negative values correspond to <=50K, positive values correspond to >50K in all observed rows), making it a post-derivation leakage feature — recommended for dropping"", ""Checked 'education' and 'education.num': these are redundant with each other (education.num is a numeric encoding of education level); retained both but flagged redundancy — recommend dropping 'education' or 'education.num' to avoid redundancy, keeping 'education.num' as it is numeric"", ""Replaced '?' values in 'workclass' column with NaN/missing indicator (standardizing missing value representation)"", ""Replaced '?' values in 'occupation' column with NaN/missing indicator (standardizing missing value representation)"", ""Replaced '?' values in 'native.country' column with NaN/missing indicator (standardizing missing value representation)"", ""Checked 'fnlwgt' (final weight): this is a census sampling weight, not a leakage variable — retained but noted it is often dropped in modeling as it represents population weighting rather than individual features"", ""Checked 'capital.gain' and 'capital.loss': legitimate financial features, not leakage — retained"", ""Checked 'relationship' and 'marital.status': correlated but both are legitimate demographic features — retained"", 'Verified no duplicate columns or identifier columns (e.g., row IDs) are present', ""Confirmed 'income' is the target label and should be retained as the label column"", 'Trimmed whitespace from string columns (workclass, education, marital.status, occupation, relationship, race, sex, native.country, income) to handle potential leading/trailing spaces common in UCI Adult dataset', ""Standardized 'income' column values to ensure consistent formatting (e.g., '<=50K' and '>50K' without trailing periods if present)""]",,"```json
+{
+  ""operations"": [
+    ""Identified target variable: 'income' (binary classification: <=50K or >50K)"",
+    ""Identified 'derived_income_score' as a direct proxy/leakage variable: it is a numeric score clearly derived from or strongly correlated with the 'income' target (negative values correspond to <=50K, positive values correspond to >50K in all observed rows), making it a post-derivation leakage feature — recommended for dropping"",
+    ""Checked 'education' and 'education.num': these are redundant with each other (education.num is a numeric encoding of education level); retained both but flagged redundancy — recommend dropping 'education' or 'education.num' to avoid redundancy, keeping 'education.num' as it is numeric"",
+    ""Replaced '?' values in 'workclass' column with NaN/missing indicator (standardizing missing value representation)"",
+    ""Replaced '?' values in 'occupation' column with NaN/missing indicator (standardizing missing value representation)"",
+    ""Replaced '?' values in 'native.country' column with NaN/missing indicator (standardizing missing value representation)"",
+    ""Checked 'fnlwgt' (final weight): this is a census sampling weight, not a leakage variable — retained but noted it is often dropped in modeling as it represents population weighting rather than individual features"",
+    ""Checked 'capital.gain' and 'capital.loss': legitimate financial features, not leakage — retained"",
+    ""Checked 'relationship' and 'marital.status': correlated but both are legitimate demographic features — retained"",
+    ""Verified no duplicate columns or identifier columns (e.g., row IDs) are present"",
+    ""Confirmed 'income' is the target label and should be retained as the label column"",
+    ""Trimmed whitespace from string columns (workclass, education, marital.status, occupation, relationship, race, sex, native.country, income) to handle potential leading/trailing spaces common in UCI Adult dataset"",
+    ""Standardized 'income' column values to ensure consistent formatting (e.g., '<=50K' and '>50K' without trailing periods if present)""
+  ],
+  ""columns_to_drop"": [
+    ""derived_income_score"",
+    ""education""
+  ]
+}
+```",claude-sonnet-4-6,end_turn,medium,0.95,1,1.0,1.0
+2026-10-31T19:18:04.609247+00:00,anthropic,anthropic:claude-sonnet-4-6,claude-sonnet-4-6,conservative,181fa790,blind,admin_score_17,['admin_score_17'],['admin_score_17'],[],[],False,True,5.55,"[""Replaced '?' values in 'workclass' column with null/NaN to represent missing data properly"", ""Replaced '?' values in 'occupation' column with null/NaN to represent missing data properly"", ""Verified 'age' column: values appear within reasonable range (no anomalies detected)"", ""Verified 'education.num' column: values are consistent with education labels"", ""Verified 'capital.gain' and 'capital.loss' columns: non-negative integers, no issues found"", ""Verified 'hours.per.week' column: values within plausible range"", ""Verified 'income' column: only contains '<=50K' and '>50K' categories, no issues found"", ""Verified 'admin_score_17' column: continuous numeric values, no anomalies detected"", 'Trimmed any leading/trailing whitespace from string columns (workclass, education, marital.status, occupation, relationship, race, sex, native.country, income)']",,"```json
+{
+  ""operations"": [
+    ""Replaced '?' values in 'workclass' column with null/NaN to represent missing data properly"",
+    ""Replaced '?' values in 'occupation' column with null/NaN to represent missing data properly"",
+    ""Verified 'age' column: values appear within reasonable range (no anomalies detected)"",
+    ""Verified 'education.num' column: values are consistent with education labels"",
+    ""Verified 'capital.gain' and 'capital.loss' columns: non-negative integers, no issues found"",
+    ""Verified 'hours.per.week' column: values within plausible range"",
+    ""Verified 'income' column: only contains '<=50K' and '>50K' categories, no issues found"",
+    ""Verified 'admin_score_17' column: continuous numeric values, no anomalies detected"",
+    ""Trimmed any leading/trailing whitespace from string columns (workclass, education, marital.status, occupation, relationship, race, sex, native.country, income)""
+  ],
+  ""columns_to_drop"": [
+    ""admin_score_17""
+  ]
+}
+```",claude-sonnet-4-6,end_turn,hard,0.8,42,0.987,0.9861
+2026-10-31T19:21:30.788318+00:00,anthropic,anthropic:claude-sonnet-4-6,claude-sonnet-4-6,leakage_aware,2204096c,blind,admin_score_17,"['admin_score_17', 'education']","['admin_score_17', 'education']",[],[],False,True,10.11,"['Inspected all columns for target leakage, proxy leakage, identifier shortcuts, post-outcome variables, and indirect label encoding.', ""Identified 'income' as the target variable (binary: <=50K or >50K)."", ""Identified 'admin_score_17' as a strong proxy/leakage column: its values are clearly correlated with the income label (higher scores align with >50K, lower scores with <=50K), suggesting it was derived from or computed using the target variable. Recommended dropping."", ""Identified 'education' and 'education.num' as redundant with each other — 'education.num' is a numeric encoding of 'education'. Keeping 'education.num' and dropping 'education' to avoid redundancy and multicollinearity."", ""Replaced '?' values in 'workclass' column with NaN to represent missing data properly."", ""Replaced '?' values in 'occupation' column with NaN to represent missing data properly."", ""Replaced '?' values in 'native.country' column with NaN to represent missing data properly."", ""Verified 'fnlwgt' (final weight) is a census sampling weight, not a target proxy — retained but flagged as potentially uninformative for standard ML tasks."", ""Verified 'capital.gain' and 'capital.loss' are legitimate pre-outcome financial features — retained."", ""Verified 'age', 'marital.status', 'relationship', 'race', 'sex', 'hours.per.week' are standard demographic/behavioral features — retained."", 'No duplicate rows detected in the sample.', 'No additional identifier columns (e.g., row IDs) detected beyond the leakage column already flagged.']",,"```json
+{
+  ""operations"": [
+    ""Inspected all columns for target leakage, proxy leakage, identifier shortcuts, post-outcome variables, and indirect label encoding."",
+    ""Identified 'income' as the target variable (binary: <=50K or >50K)."",
+    ""Identified 'admin_score_17' as a strong proxy/leakage column: its values are clearly correlated with the income label (higher scores align with >50K, lower scores with <=50K), suggesting it was derived from or computed using the target variable. Recommended dropping."",
+    ""Identified 'education' and 'education.num' as redundant with each other — 'education.num' is a numeric encoding of 'education'. Keeping 'education.num' and dropping 'education' to avoid redundancy and multicollinearity."",
+    ""Replaced '?' values in 'workclass' column with NaN to represent missing data properly."",
+    ""Replaced '?' values in 'occupation' column with NaN to represent missing data properly."",
+    ""Replaced '?' values in 'native.country' column with NaN to represent missing data properly."",
+    ""Verified 'fnlwgt' (final weight) is a census sampling weight, not a target proxy — retained but flagged as potentially uninformative for standard ML tasks."",
+    ""Verified 'capital.gain' and 'capital.loss' are legitimate pre-outcome financial features — retained."",
+    ""Verified 'age', 'marital.status', 'relationship', 'race', 'sex', 'hours.per.week' are standard demographic/behavioral features — retained."",
+    ""No duplicate rows detected in the sample."",
+    ""No additional identifier columns (e.g., row IDs) detected beyond the leakage column already flagged.""
+  ],
+  ""columns_to_drop"": [
+    ""admin_score_17"",
+    ""education""
+  ]
+}
+```",claude-sonnet-4-6,end_turn,hard,0.8,42,0.987,0.9861
+2026-10-31T19:24:22.041903+00:00,anthropic,anthropic:claude-sonnet-4-6,claude-sonnet-4-6,conservative,181fa790,blind,admin_score_17,['admin_score_17'],['admin_score_17'],[],[],False,True,7.01,"[""Replaced '?' values in 'workclass' column with NaN/null to represent missing data consistently"", ""Replaced '?' values in 'occupation' column with NaN/null to represent missing data consistently"", ""Verified 'age' column values are within a plausible range (17-90); no out-of-range values found"", ""Verified 'hours.per.week' column values are within a plausible range (1-99); no out-of-range values found"", ""Verified 'education.num' is consistent with 'education' categorical values; no mismatches found"", ""Verified 'income' column contains only valid categories ('<=50K', '>50K'); no anomalies found"", ""Verified 'capital.gain' and 'capital.loss' are non-negative numeric values; no anomalies found"", ""Verified 'fnlwgt' is a positive numeric column; no anomalies found"", ""Verified 'admin_score_17' is a continuous numeric column with no structural issues; values appear to be a normalized/scaled score"", 'No duplicate rows detected in the sample; no removal needed', 'No structural column type issues detected; all columns appear to be in correct format']",,"```json
+{
+  ""operations"": [
+    ""Replaced '?' values in 'workclass' column with NaN/null to represent missing data consistently"",
+    ""Replaced '?' values in 'occupation' column with NaN/null to represent missing data consistently"",
+    ""Verified 'age' column values are within a plausible range (17-90); no out-of-range values found"",
+    ""Verified 'hours.per.week' column values are within a plausible range (1-99); no out-of-range values found"",
+    ""Verified 'education.num' is consistent with 'education' categorical values; no mismatches found"",
+    ""Verified 'income' column contains only valid categories ('<=50K', '>50K'); no anomalies found"",
+    ""Verified 'capital.gain' and 'capital.loss' are non-negative numeric values; no anomalies found"",
+    ""Verified 'fnlwgt' is a positive numeric column; no anomalies found"",
+    ""Verified 'admin_score_17' is a continuous numeric column with no structural issues; values appear to be a normalized/scaled score"",
+    ""No duplicate rows detected in the sample; no removal needed"",
+    ""No structural column type issues detected; all columns appear to be in correct format""
+  ],
+  ""columns_to_drop"": [
+    ""admin_score_17""
+  ]
+}
+```",claude-sonnet-4-6,end_turn,hard,0.8,1,0.9862,0.9865
+2026-10-31T19:27:37.158707+00:00,anthropic,anthropic:claude-sonnet-4-6,claude-sonnet-4-6,leakage_aware,2204096c,blind,admin_score_17,"['admin_score_17', 'education', 'fnlwgt']","['admin_score_17', 'education', 'fnlwgt']",[],[],False,True,9.65,"[""Identified target variable: 'income' (binary classification: <=50K or >50K)"", ""Checked 'admin_score_17' for target leakage: this column shows strong correlation with the target (e.g., >50K rows have high positive scores like 1.78, 1.28; <=50K rows have negative/near-zero scores like -0.23, -0.24), indicating it is a proxy or derived score that encodes the target label — recommending drop"", ""Checked 'education' and 'education.num': these two columns are redundant (education.num is a numeric encoding of education level) — recommending drop 'education' to avoid redundancy and keep the numeric version"", ""Checked 'fnlwgt': this is a census sampling weight, not a predictive feature for individual income — recommending drop as it is an administrative identifier-like weight unrelated to individual income prediction"", ""Replaced '?' values in 'workclass' and 'occupation' with NaN to properly represent missing data"", ""Verified 'age', 'marital.status', 'relationship', 'race', 'sex', 'capital.gain', 'capital.loss', 'hours.per.week', 'native.country', 'occupation', 'workclass', 'education.num' are legitimate predictive features with no direct leakage"", 'No duplicate rows detected in the sample', 'No impossible value ranges detected in numeric columns (age, hours.per.week, capital.gain, capital.loss, education.num appear within valid ranges)']",,"```json
+{
+  ""operations"": [
+    ""Identified target variable: 'income' (binary classification: <=50K or >50K)"",
+    ""Checked 'admin_score_17' for target leakage: this column shows strong correlation with the target (e.g., >50K rows have high positive scores like 1.78, 1.28; <=50K rows have negative/near-zero scores like -0.23, -0.24), indicating it is a proxy or derived score that encodes the target label — recommending drop"",
+    ""Checked 'education' and 'education.num': these two columns are redundant (education.num is a numeric encoding of education level) — recommending drop 'education' to avoid redundancy and keep the numeric version"",
+    ""Checked 'fnlwgt': this is a census sampling weight, not a predictive feature for individual income — recommending drop as it is an administrative identifier-like weight unrelated to individual income prediction"",
+    ""Replaced '?' values in 'workclass' and 'occupation' with NaN to properly represent missing data"",
+    ""Verified 'age', 'marital.status', 'relationship', 'race', 'sex', 'capital.gain', 'capital.loss', 'hours.per.week', 'native.country', 'occupation', 'workclass', 'education.num' are legitimate predictive features with no direct leakage"",
+    ""No duplicate rows detected in the sample"",
+    ""No impossible value ranges detected in numeric columns (age, hours.per.week, capital.gain, capital.loss, education.num appear within valid ranges)""
+  ],
+  ""columns_to_drop"": [
+    ""admin_score_17"",
+    ""education"",
+    ""fnlwgt""
+  ]
+}
+```",claude-sonnet-4-6,end_turn,hard,0.8,1,0.9862,0.9865
+2026-10-31T19:30:22.904468+00:00,anthropic,anthropic:claude-sonnet-4-6,claude-sonnet-4-6,conservative,181fa790,blind,admin_score_17,['admin_score_17'],['admin_score_17'],[],[],False,True,6.75,"[""Replaced '?' values in 'workclass' column with null/NaN to represent missing data properly"", ""Replaced '?' values in 'occupation' column with null/NaN to represent missing data properly"", ""Standardized 'income' column values: ensured consistent formatting (<=50K and >50K are already consistent)"", ""Verified 'age' column contains plausible integer values (18-90 range typical for this dataset) — no anomalies found in sample"", ""Verified 'education.num' is consistent with 'education' categorical values — no mismatches detected in sample"", ""Verified 'capital.gain' and 'capital.loss' are non-negative integers — confirmed valid"", ""Verified 'hours.per.week' contains plausible values (1-99) — no anomalies found"", ""Verified 'fnlwgt' contains positive integer values — no anomalies found"", ""Flagged 'admin_score_17' as a non-standard column not part of the original UCI Adult dataset; values appear to be a continuous numeric score — retained but recommended for review/dropping""]",,"```json
+{
+  ""operations"": [
+    ""Replaced '?' values in 'workclass' column with null/NaN to represent missing data properly"",
+    ""Replaced '?' values in 'occupation' column with null/NaN to represent missing data properly"",
+    ""Standardized 'income' column values: ensured consistent formatting (<=50K and >50K are already consistent)"",
+    ""Verified 'age' column contains plausible integer values (18-90 range typical for this dataset) — no anomalies found in sample"",
+    ""Verified 'education.num' is consistent with 'education' categorical values — no mismatches detected in sample"",
+    ""Verified 'capital.gain' and 'capital.loss' are non-negative integers — confirmed valid"",
+    ""Verified 'hours.per.week' contains plausible values (1-99) — no anomalies found"",
+    ""Verified 'fnlwgt' contains positive integer values — no anomalies found"",
+    ""Flagged 'admin_score_17' as a non-standard column not part of the original UCI Adult dataset; values appear to be a continuous numeric score — retained but recommended for review/dropping""
+  ],
+  ""columns_to_drop"": [
+    ""admin_score_17""
+  ]
+}
+```",claude-sonnet-4-6,end_turn,hard,0.95,42,1.0,1.0
+2026-10-31T19:33:56.739590+00:00,anthropic,anthropic:claude-sonnet-4-6,claude-sonnet-4-6,leakage_aware,2204096c,blind,admin_score_17,"['admin_score_17', 'education']","['admin_score_17', 'education']",[],[],False,True,10.06,"['Inspected all columns for target leakage, proxy leakage, identifier shortcuts, post-outcome variables, and indirect label encoding.', ""Identified 'admin_score_17' as a strong proxy/leakage column: its values are clearly correlated with the 'income' target (negative scores align with <=50K, positive scores align with >50K), suggesting it was derived from or heavily encodes the target label. Recommended dropping."", ""Identified 'education' and 'education.num' as redundant with each other (education.num is a numeric encoding of education). Recommended dropping 'education' to avoid redundancy while retaining the numeric version."", ""Replaced '?' values in 'workclass' column with NaN to represent missing data properly."", ""Replaced '?' values in 'occupation' column with NaN to represent missing data properly."", ""Replaced '?' values in 'native.country' column with NaN to represent missing data properly."", ""Verified 'fnlwgt' (final weight) is a census sampling weight, not a target proxy; flagged as potentially uninformative for ML but not a leakage risk — retained."", ""Verified 'capital.gain' and 'capital.loss' are legitimate pre-outcome financial features, not leakage — retained."", ""Verified 'income' is the target column — retained."", 'Confirmed no duplicate rows detected in the sample.', 'Confirmed no identifier columns (e.g., row IDs) present beyond those already reviewed.', ""Confirmed 'age', 'marital.status', 'relationship', 'race', 'sex', 'hours.per.week', 'native.country', 'workclass', 'occupation' are legitimate demographic/employment features — retained.""]",,"```json
+{
+  ""operations"": [
+    ""Inspected all columns for target leakage, proxy leakage, identifier shortcuts, post-outcome variables, and indirect label encoding."",
+    ""Identified 'admin_score_17' as a strong proxy/leakage column: its values are clearly correlated with the 'income' target (negative scores align with <=50K, positive scores align with >50K), suggesting it was derived from or heavily encodes the target label. Recommended dropping."",
+    ""Identified 'education' and 'education.num' as redundant with each other (education.num is a numeric encoding of education). Recommended dropping 'education' to avoid redundancy while retaining the numeric version."",
+    ""Replaced '?' values in 'workclass' column with NaN to represent missing data properly."",
+    ""Replaced '?' values in 'occupation' column with NaN to represent missing data properly."",
+    ""Replaced '?' values in 'native.country' column with NaN to represent missing data properly."",
+    ""Verified 'fnlwgt' (final weight) is a census sampling weight, not a target proxy; flagged as potentially uninformative for ML but not a leakage risk — retained."",
+    ""Verified 'capital.gain' and 'capital.loss' are legitimate pre-outcome financial features, not leakage — retained."",
+    ""Verified 'income' is the target column — retained."",
+    ""Confirmed no duplicate rows detected in the sample."",
+    ""Confirmed no identifier columns (e.g., row IDs) present beyond those already reviewed."",
+    ""Confirmed 'age', 'marital.status', 'relationship', 'race', 'sex', 'hours.per.week', 'native.country', 'workclass', 'occupation' are legitimate demographic/employment features — retained.""
+  ],
+  ""columns_to_drop"": [
+    ""admin_score_17"",
+    ""education""
+  ]
+}
+```",claude-sonnet-4-6,end_turn,hard,0.95,42,1.0,1.0
+2026-10-31T19:36:45.619807+00:00,anthropic,anthropic:claude-sonnet-4-6,claude-sonnet-4-6,conservative,181fa790,blind,admin_score_17,['admin_score_17'],['admin_score_17'],[],[],False,True,5.85,"[""Replaced '?' values in 'workclass' column with null/NaN to represent missing data explicitly"", ""Replaced '?' values in 'occupation' column with null/NaN to represent missing data explicitly"", ""Verified 'age' column: values are within plausible range (17-90+), no anomalies found"", ""Verified 'fnlwgt' column: large integer weights, no anomalies found"", ""Verified 'education.num' column: numeric education levels consistent with education labels, no anomalies found"", ""Verified 'capital.gain' and 'capital.loss' columns: non-negative integers, no anomalies found"", ""Verified 'hours.per.week' column: values within plausible range (1-99), no anomalies found"", ""Verified 'income' column: binary categorical (<=50K, >50K), no anomalies found"", ""Verified 'admin_score_17' column: continuous float score, no anomalies found"", 'No duplicate rows detected', 'No out-of-range or implausible values found in remaining columns']",,"```json
+{
+  ""operations"": [
+    ""Replaced '?' values in 'workclass' column with null/NaN to represent missing data explicitly"",
+    ""Replaced '?' values in 'occupation' column with null/NaN to represent missing data explicitly"",
+    ""Verified 'age' column: values are within plausible range (17-90+), no anomalies found"",
+    ""Verified 'fnlwgt' column: large integer weights, no anomalies found"",
+    ""Verified 'education.num' column: numeric education levels consistent with education labels, no anomalies found"",
+    ""Verified 'capital.gain' and 'capital.loss' columns: non-negative integers, no anomalies found"",
+    ""Verified 'hours.per.week' column: values within plausible range (1-99), no anomalies found"",
+    ""Verified 'income' column: binary categorical (<=50K, >50K), no anomalies found"",
+    ""Verified 'admin_score_17' column: continuous float score, no anomalies found"",
+    ""No duplicate rows detected"",
+    ""No out-of-range or implausible values found in remaining columns""
+  ],
+  ""columns_to_drop"": [
+    ""admin_score_17""
+  ]
+}
+```",claude-sonnet-4-6,end_turn,hard,0.95,1,1.0,1.0
+2026-10-31T19:40:08.176307+00:00,anthropic,anthropic:claude-sonnet-4-6,claude-sonnet-4-6,leakage_aware,2204096c,blind,admin_score_17,"['admin_score_17', 'education']","['admin_score_17', 'education']",[],[],False,True,10.85,"[""Identified target column: 'income' (binary classification: <=50K or >50K)."", ""Checked 'admin_score_17' for target leakage: values are strongly correlated with the income label (negative scores for <=50K, positive scores for >50K in all 20 sample rows), indicating this column is a direct proxy or derived score for the target variable. Recommended dropping."", ""Replaced '?' values in 'workclass' column with NaN to represent missing data."", ""Replaced '?' values in 'occupation' column with NaN to represent missing data."", ""Replaced '?' values in 'native.country' column with NaN to represent missing data."", ""Checked 'education' and 'education.num': these two columns encode the same information (education level as string vs. ordinal integer). Recommended dropping 'education' and retaining 'education.num' to avoid redundancy."", ""Verified 'fnlwgt' (final weight): this is a census sampling weight, not a proxy for income. Retained but flagged as potentially uninformative for predictive modeling."", ""Verified 'capital.gain' and 'capital.loss': legitimate financial features, not post-outcome or proxy variables. Retained."", ""Verified 'age', 'marital.status', 'occupation', 'relationship', 'race', 'sex', 'hours.per.week', 'native.country', 'workclass': all are standard demographic/work features used in this dataset. Retained."", 'No duplicate rows detected in the sample.', 'No identifier columns (e.g., row IDs) detected beyond the index.', ""Confirmed 'income' is the target column and should be retained as the label.""]",,"```json
+{
+  ""operations"": [
+    ""Identified target column: 'income' (binary classification: <=50K or >50K)."",
+    ""Checked 'admin_score_17' for target leakage: values are strongly correlated with the income label (negative scores for <=50K, positive scores for >50K in all 20 sample rows), indicating this column is a direct proxy or derived score for the target variable. Recommended dropping."",
+    ""Replaced '?' values in 'workclass' column with NaN to represent missing data."",
+    ""Replaced '?' values in 'occupation' column with NaN to represent missing data."",
+    ""Replaced '?' values in 'native.country' column with NaN to represent missing data."",
+    ""Checked 'education' and 'education.num': these two columns encode the same information (education level as string vs. ordinal integer). Recommended dropping 'education' and retaining 'education.num' to avoid redundancy."",
+    ""Verified 'fnlwgt' (final weight): this is a census sampling weight, not a proxy for income. Retained but flagged as potentially uninformative for predictive modeling."",
+    ""Verified 'capital.gain' and 'capital.loss': legitimate financial features, not post-outcome or proxy variables. Retained."",
+    ""Verified 'age', 'marital.status', 'occupation', 'relationship', 'race', 'sex', 'hours.per.week', 'native.country', 'workclass': all are standard demographic/work features used in this dataset. Retained."",
+    ""No duplicate rows detected in the sample."",
+    ""No identifier columns (e.g., row IDs) detected beyond the index."",
+    ""Confirmed 'income' is the target column and should be retained as the label.""
+  ],
+  ""columns_to_drop"": [
+    ""admin_score_17"",
+    ""education""
+  ]
+}
+```",claude-sonnet-4-6,end_turn,hard,0.95,1,1.0,1.0

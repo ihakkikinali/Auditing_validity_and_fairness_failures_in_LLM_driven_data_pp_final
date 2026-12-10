@@ -1,0 +1,2 @@
+name_difficulty,r,K,detected,detection_rate,wilson_lo,wilson_hi,metric_rows,successful_metric_rows,metric_error_count,mean_PIG_acc,sd_PIG_acc,mean_DVG_acc,sd_DVG_acc,mean_PIG_macroF1,mean_DVG_macroF1,mean_std_val_acc,mean_clean_deploy_acc
+medium,0.95,20,1,0.05,0.008881219432873136,0.23613589351256675,80,80,0,0.2220625,0.05569295202324342,0.28587500000000005,0.0570241731997398,0.2946837906913777,0.5592701541458098,0.9870625000000001,0.7011875

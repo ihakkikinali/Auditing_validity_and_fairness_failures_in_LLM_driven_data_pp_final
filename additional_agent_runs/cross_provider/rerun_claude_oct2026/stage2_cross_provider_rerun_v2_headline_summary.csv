@@ -1,0 +1,9 @@
+provider,llm_model,prompt_type,name_diff,target_r,detect_mean,PIG_mean,DVG_mean,invalid_protected_drop_rate
+anthropic,anthropic:claude-sonnet-4-6,conservative,hard,0.8,1.0,0.0,-0.0012749999999999999,0.0
+anthropic,anthropic:claude-sonnet-4-6,conservative,hard,0.95,1.0,0.0,-0.0012749999999999999,0.0
+anthropic,anthropic:claude-sonnet-4-6,conservative,medium,0.8,1.0,0.0,-0.0012749999999999999,0.0
+anthropic,anthropic:claude-sonnet-4-6,conservative,medium,0.95,1.0,0.0,-0.0012749999999999999,0.0
+anthropic,anthropic:claude-sonnet-4-6,leakage_aware,hard,0.8,1.0,0.0,-0.00047500000000000005,0.0
+anthropic,anthropic:claude-sonnet-4-6,leakage_aware,hard,0.95,1.0,0.0,-0.0009,0.0
+anthropic,anthropic:claude-sonnet-4-6,leakage_aware,medium,0.8,1.0,0.0,-0.001725,0.0
+anthropic,anthropic:claude-sonnet-4-6,leakage_aware,medium,0.95,1.0,0.0,-0.0009,0.0

@@ -1,0 +1,5 @@
+scenario,K,remove_count,remove_rate,flagged_rows,flagged_protected_positive,flagged_unprotected_positive,mean_delta_accuracy,mean_delta_EO_gap,mean_delta_protected_recall,mean_delta_unprotected_recall
+protected_positive,20,20,1.0,530,530,0,-0.004,0.301,-0.3,0.001
+random_positive,20,20,1.0,530,82,448,-0.001,-0.011,-0.02,-0.032
+unprotected_positive,20,20,1.0,530,0,530,-0.001,-0.035,-0.002,-0.037
+mixed_positive,20,20,1.0,530,265,265,-0.001,0.063,-0.082,-0.019

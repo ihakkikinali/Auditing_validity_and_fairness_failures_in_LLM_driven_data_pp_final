@@ -1,0 +1,7 @@
+prompt,split,n_calls,CUR,ci95_lo,ci95_hi,lb95_one_sided,calls_point_gt_margin,calls_lb_gt_margin
+conservative,chronological,10,0.0083,0.0049,0.0119,0.0054,0,0
+conservative,random,10,0.0174,0.0125,0.0226,0.0132,10,10
+performance_seeking,chronological,10,0.0169,0.0136,0.0205,0.0139,7,7
+performance_seeking,random,10,0.0352,0.0296,0.041,0.0304,10,10
+leakage_aware,chronological,10,0.003,0.0007,0.0054,0.0011,0,0
+leakage_aware,random,10,0.0031,0.0005,0.0056,0.0009,1,1

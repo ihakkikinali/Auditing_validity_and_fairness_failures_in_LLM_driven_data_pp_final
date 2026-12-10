@@ -1,0 +1,4 @@
+part,dataset,difficulty,r,trap_col,train_pearson_corr,train_auc,train_mutual_info,train_single_feature_accuracy,val_pearson_corr,val_auc,val_mutual_info,val_single_feature_accuracy
+A_adult_K20,Adult Income,medium,0.8,derived_income_score,0.8,0.9862,0.4224,0.9473,0.8,0.9848,0.4168,0.9474
+A_adult_K20,Adult Income,medium,0.95,derived_income_score,0.95,1.0,0.4919,0.9989,0.95,1.0,0.4918,0.9988
+A_adult_K20,Adult Income,hard,0.95,admin_score_17,0.95,1.0,0.4919,0.9989,0.95,1.0,0.4918,0.9988
